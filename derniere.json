@@ -1,12 +1,13 @@
 {
-  "suite": "2.45.2",
-  "date": "2026-11-27T15:07:33.403Z",
+  "suite": "2.46.0",
+  "date": "2026-11-29T13:04:20.153Z",
   "depuis": "2.24.0",
   "notes": [
-    "Lanterne Spectacle 2.45.2 : point verrouillé en manuel avec la courbe de Lanterne Cam.",
-    "- Lanterne Cam 1.8.2 : si la caméra se remet d'elle-même en autofocus, Cam la remet en manuel aussitôt (courbe cochée) ; « Auto » demandé exprès coupe la courbe.",
-    "- Lanterne Cam 1.8.2 : pavé tactile de la manette = luminosité AE au choix."
+    "Lanterne Spectacle 2.46.0 : pupitre PTZ Samsung SPC-1010 (ou autre clavier Pelco) dans Lanterne Cam.",
+    "- Lanterne Cam 1.9.0 : un pupitre relié en USB, réglé en SAMSUNG-T (conseillé pour la SPC-1010), PELCO-D ou PELCO-P, pilote les caméras (joystick, zoom, point, presets) ; Cam ne fait qu'écouter.",
+    "- Lanterne Cam 1.9.0 : en SAMSUNG-T, le zoom suit la force de rotation de la molette ; en PELCO, il part lentement puis accélère.",
+    "- Lanterne Cam 1.9.0 : bouton « Pupitre… » : port, vitesse (9250 bauds pour la SPC-1010), IRIS OPEN / CLOSE = luminosité AE + / −, action de chaque touche (A/F, SWING, presets 81 à 94 en touches de fonction)."
   ],
-  "maj": "Lanterne-Spectacle-Mise-a-jour-2.45.2.lanternemaj",
-  "taille": 10142629
+  "maj": "Lanterne-Spectacle-Mise-a-jour-2.46.0.lanternemaj",
+  "taille": 10161275
 }
