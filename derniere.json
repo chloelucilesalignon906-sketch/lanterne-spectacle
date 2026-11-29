@@ -1,13 +1,13 @@
 {
-  "suite": "2.46.0",
-  "date": "2026-11-29T13:04:20.153Z",
+  "suite": "2.47.0",
+  "date": "2026-11-29T16:07:21.218Z",
   "depuis": "2.24.0",
   "notes": [
-    "Lanterne Spectacle 2.46.0 : pupitre PTZ Samsung SPC-1010 (ou autre clavier Pelco) dans Lanterne Cam.",
-    "- Lanterne Cam 1.9.0 : un pupitre relié en USB, réglé en SAMSUNG-T (conseillé pour la SPC-1010), PELCO-D ou PELCO-P, pilote les caméras (joystick, zoom, point, presets) ; Cam ne fait qu'écouter.",
-    "- Lanterne Cam 1.9.0 : en SAMSUNG-T, le zoom suit la force de rotation de la molette ; en PELCO, il part lentement puis accélère.",
-    "- Lanterne Cam 1.9.0 : bouton « Pupitre… » : port, vitesse (9250 bauds pour la SPC-1010), IRIS OPEN / CLOSE = luminosité AE + / −, action de chaque touche (A/F, SWING, presets 81 à 94 en touches de fonction)."
+    "Lanterne Spectacle 2.47.0 : quatre nouveaux skins, faits de verre et de lumière.",
+    "- Prisme, Nébuleuse, Braise et Laser s'ajoutent dans Lanterne Launcher 1.9.0 (bouton Skin) : quatorze skins en tout.",
+    "- Prisme : verre dépoli irisé, reflets holographiques. Nébuleuse : ciel étoilé, verre fumé, lueurs d'étoiles.",
+    "- Braise : verre fumé et lueur de braise, GO incandescent. Laser : faisceaux dans le noir, traits fins lumineux."
   ],
-  "maj": "Lanterne-Spectacle-Mise-a-jour-2.46.0.lanternemaj",
-  "taille": 10161275
+  "maj": "Lanterne-Spectacle-Mise-a-jour-2.47.0.lanternemaj",
+  "taille": 13737227
 }
