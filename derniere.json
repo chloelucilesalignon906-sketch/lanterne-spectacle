@@ -1,13 +1,14 @@
 {
-  "suite": "2.47.0",
-  "date": "2026-11-29T16:07:21.218Z",
+  "suite": "2.48.0",
+  "date": "2026-11-30T18:51:56.375Z",
   "depuis": "2.24.0",
   "notes": [
-    "Lanterne Spectacle 2.47.0 : quatre nouveaux skins, faits de verre et de lumière.",
-    "- Prisme, Nébuleuse, Braise et Laser s'ajoutent dans Lanterne Launcher 1.9.0 (bouton Skin) : quatorze skins en tout.",
-    "- Prisme : verre dépoli irisé, reflets holographiques. Nébuleuse : ciel étoilé, verre fumé, lueurs d'étoiles.",
-    "- Braise : verre fumé et lueur de braise, GO incandescent. Laser : faisceaux dans le noir, traits fins lumineux."
+    "Lanterne Spectacle 2.48.0 : Lanterne Cam 1.10.0, Multiview et caméras IP sans NDI.",
+    "- Nouvel onglet Multiview : les caméras en mosaïque (1, 2, 4, 6, 8 ou 9 cases), le contenu de chaque case au choix (caméra, programme, aperçu), noms et contour rouge / vert.",
+    "- Fenêtre Multiview en plein écran sur un autre écran, ou en fenêtre / plein écran sur l'écran de régie (double-clic ou Échap, ⌘⇧3 pour ouvrir / fermer).",
+    "- Une image en grand dans le Multiview, puis retour à la mosaïque : clic dans la fenêtre, ou touches Stream Deck (module Companion 2.21.0, catégorie « Cam Multiview »).",
+    "- Caméras IP en H.264 sans licence NDI (Panasonic AW-HE40…) : Caméras… › « Caméra IP en H.264 » + adresse IP. Flux RTSP décodé par la puce vidéo."
   ],
-  "maj": "Lanterne-Spectacle-Mise-a-jour-2.47.0.lanternemaj",
-  "taille": 13737227
+  "maj": "Lanterne-Spectacle-Mise-a-jour-2.48.0.lanternemaj",
+  "taille": 13754782
 }
