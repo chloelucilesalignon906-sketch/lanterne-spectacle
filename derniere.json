@@ -1,13 +1,12 @@
 {
-  "suite": "2.48.3",
-  "date": "2026-12-01T10:41:05.649Z",
+  "suite": "2.49.0",
+  "date": "2026-12-01T11:33:40.902Z",
   "depuis": "2.24.0",
   "notes": [
-    "Lanterne Spectacle 2.48.3 : Lanterne Cam 1.10.3, caméras IP Panasonic (AW-UE50, AW-HE40).",
-    "- Chaque essai de connexion qui échoue ferme proprement sa session chez la caméra : elle ne se remplit plus (« 503 Service Unavailable »).",
-    "- Caméra occupée (503) : message clair et nouvel essai 30 s plus tard ; les autres essais sont de plus en plus espacés.",
-    "- Comprend la 2.48.2 : passage automatique TCP, puis UDP, puis multicast si la caméra n'envoie rien."
+    "Lanterne Spectacle 2.49.0 : Lanterne Player 1.12.0, nouvelle fin « Cut au noir ».",
+    "- Clip vidéo (« À la fin ») et conducteur : « Cut au noir » coupe net à la fin de la vidéo et passe au noir tout de suite, sans fondu et sans rester sur la dernière image ; le son s'arrête en même temps.",
+    "- Dans le conducteur, « Cut au noir, attendre le GO » retire aussi d'un coup les médias superposés, puis attend le GO suivant."
   ],
-  "maj": "Lanterne-Spectacle-Mise-a-jour-2.48.3.lanternemaj",
-  "taille": 13758230
+  "maj": "Lanterne-Spectacle-Mise-a-jour-2.49.0.lanternemaj",
+  "taille": 13758701
 }
