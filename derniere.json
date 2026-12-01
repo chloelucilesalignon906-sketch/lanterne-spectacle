@@ -1,14 +1,12 @@
 {
-  "suite": "2.48.1",
-  "date": "2026-12-01T10:20:35.493Z",
+  "suite": "2.48.2",
+  "date": "2026-12-01T10:32:19.137Z",
   "depuis": "2.24.0",
   "notes": [
-    "Lanterne Spectacle 2.48.1 : Lanterne Cam 1.10.1, correctif des caméras IP en H.264 (Panasonic AW-HE40).",
-    "- Images reçues quand la caméra choisit elle-même ses canaux dans la liaison TCP (« plus d'image » avec une vraie HE40).",
-    "- Caméra réglée en « Multicast » dans sa page web : Lanterne Cam s'abonne à son adresse de groupe (239.192.0.20:37004 par défaut), par la carte réseau de la caméra.",
-    "- Adresse multicast tapée à la place de celle de la caméra : message clair au lieu d'essais sans fin.",
-    "- État plus parlant (attente des images, dernier problème) et détails de la liaison dans le journal de Lanterne Cam."
+    "Lanterne Spectacle 2.48.2 : Lanterne Cam 1.10.2, caméras IP Panasonic (AW-UE50, AW-HE40) en H.264.",
+    "- Si la caméra accepte la liaison TCP sans y envoyer d'images, Lanterne Cam passe tout seul en UDP, puis en multicast, et garde la façon qui marche.",
+    "- Le journal de Lanterne Cam note ce qui arrive de la caméra (paquets, canaux, types) pour trouver une panne."
   ],
-  "maj": "Lanterne-Spectacle-Mise-a-jour-2.48.1.lanternemaj",
-  "taille": 13757129
+  "maj": "Lanterne-Spectacle-Mise-a-jour-2.48.2.lanternemaj",
+  "taille": 13757549
 }
