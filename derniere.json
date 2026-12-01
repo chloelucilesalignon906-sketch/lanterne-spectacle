@@ -1,12 +1,11 @@
 {
-  "suite": "2.50.0",
-  "date": "2026-12-01T13:35:42.267Z",
+  "suite": "2.51.0",
+  "date": "2026-12-01T13:58:56.737Z",
   "depuis": "2.24.0",
   "notes": [
-    "Lanterne Spectacle 2.50.0 : Lanterne Cam 1.11.0, Lanterne Player 1.13.0, Lanterne Infodécor 1.10.0.",
-    "- Lanterne Cam : chaque retour de la suite (Player, Infodécor, PPT) peut venir d'un autre ordinateur du réseau (liste en haut du retour). Sur l'autre ordinateur : menu Contrôle › « Image … pour les autres ordinateurs » dans Player et Infodécor, case « Image pour les autres ordinateurs » dans PPT.",
-    "- Lanterne Cam : image des caméras IP régulière (plus de saccade une fois par seconde à chaque image clé), plus grand tampon de réception et paquets perdus notés dans le journal."
+    "Lanterne Spectacle 2.51.0 : Lanterne Cam 1.12.0 (comprend la 2.50.1).",
+    "- Multiview : une case peut montrer un retour de la suite (« Retour Player », « Retour Infodécor », « Retour PPT »), de cet ordinateur ou d'un autre. Il est reçu même si sa case « Retours de la suite » est décochée. Companion : source player, infodecor ou ppt."
   ],
-  "maj": "Lanterne-Spectacle-Mise-a-jour-2.50.0.lanternemaj",
-  "taille": 13786855
+  "maj": "Lanterne-Spectacle-Mise-a-jour-2.51.0.lanternemaj",
+  "taille": 13791038
 }
