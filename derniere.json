@@ -1,11 +1,11 @@
 {
-  "suite": "2.51.0",
-  "date": "2026-12-01T13:58:56.737Z",
+  "suite": "2.51.1",
+  "date": "2026-12-01T14:30:48.461Z",
   "depuis": "2.24.0",
   "notes": [
-    "Lanterne Spectacle 2.51.0 : Lanterne Cam 1.12.0 (comprend la 2.50.1).",
-    "- Multiview : une case peut montrer un retour de la suite (« Retour Player », « Retour Infodécor », « Retour PPT »), de cet ordinateur ou d'un autre. Il est reçu même si sa case « Retours de la suite » est décochée. Companion : source player, infodecor ou ppt."
+    "Lanterne Spectacle 2.51.1 : Lanterne Cam 1.12.1.",
+    "- Retours de Player et d'Infodécor du même ordinateur : image plus fluide (petite réserve de réception de 80 ms au lieu de zéro, qui faisait saccader)."
   ],
-  "maj": "Lanterne-Spectacle-Mise-a-jour-2.51.0.lanternemaj",
-  "taille": 13791038
+  "maj": "Lanterne-Spectacle-Mise-a-jour-2.51.1.lanternemaj",
+  "taille": 13791072
 }
