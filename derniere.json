@@ -1,12 +1,11 @@
 {
-  "suite": "2.49.0",
-  "date": "2026-12-01T11:33:40.902Z",
+  "suite": "2.49.1",
+  "date": "2026-12-01T11:39:53.236Z",
   "depuis": "2.24.0",
   "notes": [
-    "Lanterne Spectacle 2.49.0 : Lanterne Player 1.12.0, nouvelle fin « Cut au noir ».",
-    "- Clip vidéo (« À la fin ») et conducteur : « Cut au noir » coupe net à la fin de la vidéo et passe au noir tout de suite, sans fondu et sans rester sur la dernière image ; le son s'arrête en même temps.",
-    "- Dans le conducteur, « Cut au noir, attendre le GO » retire aussi d'un coup les médias superposés, puis attend le GO suivant."
+    "Lanterne Spectacle 2.49.1 : Lanterne Cam 1.10.4 (comprend la 2.49.0, Lanterne Player 1.12.0).",
+    "- Caméras IP en H.264 : quand le Wi-Fi et le câble RJ45 sont sur le même réseau (ex. 10.220.0.x), Lanterne Cam passe par le câble pour joindre la caméra au lieu de la chercher par le Wi-Fi (« EHOSTDOWN »)."
   ],
-  "maj": "Lanterne-Spectacle-Mise-a-jour-2.49.0.lanternemaj",
-  "taille": 13758701
+  "maj": "Lanterne-Spectacle-Mise-a-jour-2.49.1.lanternemaj",
+  "taille": 13759395
 }
