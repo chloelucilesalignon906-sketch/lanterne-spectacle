@@ -1,11 +1,11 @@
 {
-  "suite": "2.53.0",
-  "date": "2026-12-01T15:52:27.784Z",
+  "suite": "2.54.0",
+  "date": "2026-12-01T19:28:51.185Z",
   "depuis": "2.24.0",
   "notes": [
-    "Lanterne Spectacle 2.53.0 : Lanterne Cam 1.14.0.",
-    "- Lanterne Cam : image des caméras NDI régulière (Tenveo et autres NDI|HX) : plus de saccade une fois par seconde quand une image clé arrive en retard. Une petite réserve se règle seule (affichée dans l'onglet NDI de la caméra)."
+    "Lanterne Spectacle 2.54.0 : Lanterne Cam 1.15.0.",
+    "- Lanterne Cam : sources USB. Une webcam, une caméra USB ou un boîtier d'acquisition HDMI / SDI en USB (Elgato Cam Link, Magewell, AVerMedia…) se choisit dans Caméras… › Source « USB : nom de l'appareil », comme une caméra NDI : vignette, aperçu, programme, cadres, couleur, Multiview, Companion. Définition et images par seconde au choix. Son de l'appareil à écouter sur une sortie au choix, toujours ou seulement au programme. Sur Mac, autoriser Lanterne Cam pour la Caméra (et le Micro pour le son) à la première question."
   ],
-  "maj": "Lanterne-Spectacle-Mise-a-jour-2.53.0.lanternemaj",
-  "taille": 13807464
+  "maj": "Lanterne-Spectacle-Mise-a-jour-2.54.0.lanternemaj",
+  "taille": 13817176
 }
