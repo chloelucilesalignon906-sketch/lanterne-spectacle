@@ -1,11 +1,11 @@
 {
-  "suite": "2.51.1",
-  "date": "2026-12-01T14:30:48.461Z",
+  "suite": "2.52.0",
+  "date": "2026-12-01T14:38:44.193Z",
   "depuis": "2.24.0",
   "notes": [
-    "Lanterne Spectacle 2.51.1 : Lanterne Cam 1.12.1.",
-    "- Retours de Player et d'Infodécor du même ordinateur : image plus fluide (petite réserve de réception de 80 ms au lieu de zéro, qui faisait saccader)."
+    "Lanterne Spectacle 2.52.0 : Lanterne Cam 1.13.0.",
+    "- Lanterne Cam : Multiview « Personnalisée ». Bouton « Personnaliser la disposition… » dans l'onglet Multiview : chaque case se glisse à la souris et s'agrandit par ses coins (en 16:9 ou libre), jusqu'à 12 cases, position et taille aussi en %, « Partir de » une disposition prête, « Mettre devant » pour les cases qui se chevauchent."
   ],
-  "maj": "Lanterne-Spectacle-Mise-a-jour-2.51.1.lanternemaj",
-  "taille": 13791072
+  "maj": "Lanterne-Spectacle-Mise-a-jour-2.52.0.lanternemaj",
+  "taille": 13795807
 }
