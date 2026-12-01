@@ -1,12 +1,13 @@
 {
-  "suite": "2.48.2",
-  "date": "2026-12-01T10:32:19.137Z",
+  "suite": "2.48.3",
+  "date": "2026-12-01T10:41:05.649Z",
   "depuis": "2.24.0",
   "notes": [
-    "Lanterne Spectacle 2.48.2 : Lanterne Cam 1.10.2, caméras IP Panasonic (AW-UE50, AW-HE40) en H.264.",
-    "- Si la caméra accepte la liaison TCP sans y envoyer d'images, Lanterne Cam passe tout seul en UDP, puis en multicast, et garde la façon qui marche.",
-    "- Le journal de Lanterne Cam note ce qui arrive de la caméra (paquets, canaux, types) pour trouver une panne."
+    "Lanterne Spectacle 2.48.3 : Lanterne Cam 1.10.3, caméras IP Panasonic (AW-UE50, AW-HE40).",
+    "- Chaque essai de connexion qui échoue ferme proprement sa session chez la caméra : elle ne se remplit plus (« 503 Service Unavailable »).",
+    "- Caméra occupée (503) : message clair et nouvel essai 30 s plus tard ; les autres essais sont de plus en plus espacés.",
+    "- Comprend la 2.48.2 : passage automatique TCP, puis UDP, puis multicast si la caméra n'envoie rien."
   ],
-  "maj": "Lanterne-Spectacle-Mise-a-jour-2.48.2.lanternemaj",
-  "taille": 13757549
+  "maj": "Lanterne-Spectacle-Mise-a-jour-2.48.3.lanternemaj",
+  "taille": 13758230
 }
