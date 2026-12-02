@@ -1,11 +1,16 @@
 {
-  "suite": "2.55.1",
-  "date": "2026-12-02T11:47:35.490Z",
+  "suite": "2.56.0",
+  "date": "2026-12-02T15:35:19.094Z",
   "depuis": "2.24.0",
   "notes": [
-    "Lanterne Spectacle 2.55.1 : Lanterne Cam 1.16.1.",
-    "- Lanterne Cam : iris de la Tenveo à la bonne échelle (13 = F1.6 … fermé), reconnue d'office. Touches IRIS OPEN / CLOSE du pupitre (réglage « Iris » dans Pupitre…), pavé de la manette et liste Iris : ouvert / fermé cran par cran, F1.6 au plus ouvert."
+    "Lanterne Spectacle 2.56.0 : Lanterne Cam 1.17.0.",
+    "- Lanterne Cam : moins de retard au pupitre, à la manette et au Stream Deck : les mouvements (pan / tilt, zoom, point) passent devant les lectures de réglages et partent tout de suite, même pendant une lecture ; les lectures de fond s'arrêtent pendant un geste au pupitre.",
+    "- Lanterne Cam : pupitre, nouvelle « Vitesse de départ du pan / tilt » : le joystick à peine poussé fait partir la caméra tout de suite à une vitesse visible (0 = comme avant).",
+    "- Lanterne Cam : pupitre, mesure du retard (fenêtre Pupitre ouverte) : temps entre la trame du pupitre, l'accusé de la caméra et le moment où la caméra tourne vraiment.",
+    "- Lanterne Cam : Tenveo, style d'image (Standard, PC, Beautiful) et balance des blancs en kelvins de 2500 à 9000 K (par 100 K), par la page web de la caméra ; si la caméra le demande, l'identifiant de sa page web se tape dans l'onglet PTZ (gardé sur ce Mac seulement).",
+    "- Lanterne Cam : caméra PTZ en point auto, après un zoom ou un preset, Cam attend que le point soit fait puis la repasse en manuel (le point ne cherche plus quand quelqu'un bouge). Case « Point auto : repasser en manuel une fois le point fait après un zoom » dans l'onglet PTZ, cochée d'office.",
+    "- Lanterne Cam : gain de la Tenveo de 0 à 99 (comme sa page web) dans l'onglet PTZ et les touches gain + / − du pupitre (pas de 5) ; 0 à 15 pour les autres caméras."
   ],
-  "maj": "Lanterne-Spectacle-Mise-a-jour-2.55.1.lanternemaj",
-  "taille": 13818866
+  "maj": "Lanterne-Spectacle-Mise-a-jour-2.56.0.lanternemaj",
+  "taille": 13825810
 }
