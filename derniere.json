@@ -1,16 +1,12 @@
 {
-  "suite": "2.56.0",
-  "date": "2026-12-02T15:35:19.094Z",
+  "suite": "2.56.1",
+  "date": "2026-12-02T16:21:09.216Z",
   "depuis": "2.24.0",
   "notes": [
-    "Lanterne Spectacle 2.56.0 : Lanterne Cam 1.17.0.",
-    "- Lanterne Cam : moins de retard au pupitre, à la manette et au Stream Deck : les mouvements (pan / tilt, zoom, point) passent devant les lectures de réglages et partent tout de suite, même pendant une lecture ; les lectures de fond s'arrêtent pendant un geste au pupitre.",
-    "- Lanterne Cam : pupitre, nouvelle « Vitesse de départ du pan / tilt » : le joystick à peine poussé fait partir la caméra tout de suite à une vitesse visible (0 = comme avant).",
-    "- Lanterne Cam : pupitre, mesure du retard (fenêtre Pupitre ouverte) : temps entre la trame du pupitre, l'accusé de la caméra et le moment où la caméra tourne vraiment.",
-    "- Lanterne Cam : Tenveo, style d'image (Standard, PC, Beautiful) et balance des blancs en kelvins de 2500 à 9000 K (par 100 K), par la page web de la caméra ; si la caméra le demande, l'identifiant de sa page web se tape dans l'onglet PTZ (gardé sur ce Mac seulement).",
-    "- Lanterne Cam : caméra PTZ en point auto, après un zoom ou un preset, Cam attend que le point soit fait puis la repasse en manuel (le point ne cherche plus quand quelqu'un bouge). Case « Point auto : repasser en manuel une fois le point fait après un zoom » dans l'onglet PTZ, cochée d'office.",
-    "- Lanterne Cam : gain de la Tenveo de 0 à 99 (comme sa page web) dans l'onglet PTZ et les touches gain + / − du pupitre (pas de 5) ; 0 à 15 pour les autres caméras."
+    "Lanterne Spectacle 2.56.1 : Lanterne Cam 1.17.1.",
+    "- Lanterne Cam : Tenveo, netteté (Sharpness), luminosité, contraste, saturation et teinte de 0 à 99 comme sur la page web de la caméra, dans l'onglet PTZ, partie Image (remplacent les curseurs VISCA 0-14 sur la Tenveo).",
+    "- Rappel 2.56.0 : moins de retard au pupitre (mouvements prioritaires, vitesse de départ du pan / tilt, mesure du retard), style d'image et balance des blancs en kelvins (2500-9000 K) sur la Tenveo, point auto puis manuel après un zoom, gain de la Tenveo de 0 à 99."
   ],
-  "maj": "Lanterne-Spectacle-Mise-a-jour-2.56.0.lanternemaj",
-  "taille": 13825810
+  "maj": "Lanterne-Spectacle-Mise-a-jour-2.56.1.lanternemaj",
+  "taille": 13825588
 }
