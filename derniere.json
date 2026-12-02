@@ -1,11 +1,11 @@
 {
-  "suite": "2.54.0",
-  "date": "2026-12-01T19:28:51.185Z",
+  "suite": "2.55.0",
+  "date": "2026-12-02T11:35:09.786Z",
   "depuis": "2.24.0",
   "notes": [
-    "Lanterne Spectacle 2.54.0 : Lanterne Cam 1.15.0.",
-    "- Lanterne Cam : sources USB. Une webcam, une caméra USB ou un boîtier d'acquisition HDMI / SDI en USB (Elgato Cam Link, Magewell, AVerMedia…) se choisit dans Caméras… › Source « USB : nom de l'appareil », comme une caméra NDI : vignette, aperçu, programme, cadres, couleur, Multiview, Companion. Définition et images par seconde au choix. Son de l'appareil à écouter sur une sortie au choix, toujours ou seulement au programme. Sur Mac, autoriser Lanterne Cam pour la Caméra (et le Micro pour le son) à la première question."
+    "Lanterne Spectacle 2.55.0 : Lanterne Cam 1.16.0.",
+    "- Lanterne Cam : mise au point de la Tenveo pilotée directement. Avec la courbe de point, le curseur du zoom, le Stream Deck et les presets envoient le zoom et son point ensemble (net à l'arrivée), et à la fin d'un zoom tenu le point se pose d'un coup sur la courbe au lieu de la rattraper lentement. Point turbo bien plus rapide sur la Tenveo."
   ],
-  "maj": "Lanterne-Spectacle-Mise-a-jour-2.54.0.lanternemaj",
-  "taille": 13817176
+  "maj": "Lanterne-Spectacle-Mise-a-jour-2.55.0.lanternemaj",
+  "taille": 13818368
 }
