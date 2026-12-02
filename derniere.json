@@ -1,11 +1,11 @@
 {
-  "suite": "2.55.0",
-  "date": "2026-12-02T11:35:09.786Z",
+  "suite": "2.55.1",
+  "date": "2026-12-02T11:47:35.490Z",
   "depuis": "2.24.0",
   "notes": [
-    "Lanterne Spectacle 2.55.0 : Lanterne Cam 1.16.0.",
-    "- Lanterne Cam : mise au point de la Tenveo pilotée directement. Avec la courbe de point, le curseur du zoom, le Stream Deck et les presets envoient le zoom et son point ensemble (net à l'arrivée), et à la fin d'un zoom tenu le point se pose d'un coup sur la courbe au lieu de la rattraper lentement. Point turbo bien plus rapide sur la Tenveo."
+    "Lanterne Spectacle 2.55.1 : Lanterne Cam 1.16.1.",
+    "- Lanterne Cam : iris de la Tenveo à la bonne échelle (13 = F1.6 … fermé), reconnue d'office. Touches IRIS OPEN / CLOSE du pupitre (réglage « Iris » dans Pupitre…), pavé de la manette et liste Iris : ouvert / fermé cran par cran, F1.6 au plus ouvert."
   ],
-  "maj": "Lanterne-Spectacle-Mise-a-jour-2.55.0.lanternemaj",
-  "taille": 13818368
+  "maj": "Lanterne-Spectacle-Mise-a-jour-2.55.1.lanternemaj",
+  "taille": 13818866
 }
