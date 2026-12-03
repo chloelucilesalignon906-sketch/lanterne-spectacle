@@ -1,0 +1,83 @@
+name: Fabriquer Reset VP Christie
+
+on:
+  push:
+    branches: [reset-vp-christie]
+    paths-ignore: ["livraison/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+env:
+  PYTHONIOENCODING: utf-8
+
+jobs:
+  mac:
+    runs-on: macos-14   # Apple Silicon (arm64)
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install PySide6-Essentials==6.8.1 pyinstaller==6.11.1 pillow
+      - name: Test du moteur contre un faux VP
+        run: python tests/test_moteur.py
+      - name: Compilation
+        run: |
+          pyinstaller --noconfirm --windowed --name "Reset VP Christie" \
+            --icon icone.png --add-data "icone.png:." \
+            --osx-bundle-identifier fr.laplacette.resetvpchristie app.py
+          P="dist/Reset VP Christie.app/Contents/Info.plist"
+          /usr/libexec/PlistBuddy -c "Add :NSLocalNetworkUsageDescription string 'Pour parler aux vidéoprojecteurs Christie sur le réseau local.'" "$P"
+          /usr/libexec/PlistBuddy -c "Add :CFBundleShortVersionString string 1.0" "$P" || /usr/libexec/PlistBuddy -c "Set :CFBundleShortVersionString 1.0" "$P"
+          codesign --force --deep -s - "dist/Reset VP Christie.app"
+          mkdir -p sortie
+          ditto -c -k --keepParent "dist/Reset VP Christie.app" "sortie/Reset-VP-Christie-Mac.zip"
+      - name: Vérifier que l'appli démarre
+        run: |
+          "dist/Reset VP Christie.app/Contents/MacOS/Reset VP Christie" &
+          sleep 12
+          kill -0 $! && echo "L'appli tourne" && kill $!
+      - uses: actions/upload-artifact@v4
+        with: { name: mac, path: sortie/ }
+
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install PySide6-Essentials==6.8.1 pyinstaller==6.11.1 pillow
+      - name: Test du moteur contre un faux VP
+        run: python tests/test_moteur.py
+      - name: Compilation
+        run: |
+          pyinstaller --noconfirm --onefile --windowed --name "Reset VP Christie" --icon icone.png --add-data "icone.png;." app.py
+          mkdir sortie
+          Compress-Archive -Path "dist/Reset VP Christie.exe" -DestinationPath "sortie/Reset-VP-Christie-Windows.zip"
+        shell: pwsh
+      - name: Vérifier que l'appli démarre
+        shell: pwsh
+        run: |
+          $p = Start-Process "dist/Reset VP Christie.exe" -PassThru
+          Start-Sleep 15
+          if ($p.HasExited) { throw "L'appli s'est fermée" } else { "L'appli tourne"; Stop-Process $p }
+      - uses: actions/upload-artifact@v4
+        with: { name: windows, path: sortie/ }
+
+  livrer:
+    needs: [mac, windows]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: telecharge }
+      - name: Déposer les applis dans livraison/
+        run: |
+          mkdir -p livraison
+          cp telecharge/mac/*.zip telecharge/windows/*.zip livraison/
+          git config user.name "fabrication"
+          git config user.email "fabrication@users.noreply.github.com"
+          git add livraison
+          git commit -m "Applis compilées (${GITHUB_SHA::7})" || exit 0
+          git push
