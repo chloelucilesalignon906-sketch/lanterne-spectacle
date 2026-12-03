@@ -22,10 +22,8 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - os: macos-15          # Apple Silicon
-            suffixe: Mac
           - os: macos-15-intel    # secours (tourne aussi sur M1 via Rosetta)
-            suffixe: Mac-Intel
+            suffixe: Mac
     runs-on: ${{ matrix.os }}
     timeout-minutes: 40
     steps:
