@@ -453,8 +453,33 @@ def main():
         app.setWindowIcon(QIcon(icone))
     f = Fenetre()
     f.show()
+    if "--autotest" in sys.argv:
+        from PySide6.QtCore import QTimer
+        QTimer.singleShot(2000, app.quit)
+        app.exec()
+        print("AUTOTEST OK")
+        return
     sys.exit(app.exec())
 
 
+def journal_plantage():
+    """En cas de plantage, écrit l'erreur dans un fichier à côté du profil."""
+    import traceback
+    texte = traceback.format_exc()
+    print(texte, file=sys.stderr)
+    try:
+        dossier = os.path.join(os.path.expanduser("~"), "Reset VP Christie - erreur.txt")
+        with open(dossier, "w", encoding="utf-8") as f:
+            f.write(texte)
+    except OSError:
+        pass
+
+
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except SystemExit:
+        raise
+    except BaseException:
+        journal_plantage()
+        sys.exit(1)

@@ -13,8 +13,19 @@ env:
   PYTHONIOENCODING: utf-8
 
 jobs:
-  mac:
-    runs-on: macos-14   # Apple Silicon (arm64)
+  fabriquer:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: macos-latest      # Apple Silicon (arm64)
+            nom: mac
+          - os: windows-latest
+            nom: windows
+    runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        shell: bash
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -22,51 +33,58 @@ jobs:
       - run: pip install PySide6-Essentials==6.8.1 pyinstaller==6.11.1 pillow
       - name: Test du moteur contre un faux VP
         run: python tests/test_moteur.py
-      - name: Compilation
+      - name: Auto-test de la fenêtre (sans compilation)
+        run: |
+          if ! QT_QPA_PLATFORM=offscreen python app.py --autotest > out.txt 2>&1; then
+            cat out.txt
+            echo "::error title=autotest-python::$(tail -c 1500 out.txt | sed ':a;N;$!ba;s/\n/%0A/g')"
+            exit 1
+          fi
+          cat out.txt
+
+      - name: Compilation Mac
+        if: matrix.nom == 'mac'
         run: |
           pyinstaller --noconfirm --windowed --name "Reset VP Christie" \
             --icon icone.png --add-data "icone.png:." \
             --osx-bundle-identifier fr.laplacette.resetvpchristie app.py
           P="dist/Reset VP Christie.app/Contents/Info.plist"
           /usr/libexec/PlistBuddy -c "Add :NSLocalNetworkUsageDescription string 'Pour parler aux vidéoprojecteurs Christie sur le réseau local.'" "$P"
-          /usr/libexec/PlistBuddy -c "Add :CFBundleShortVersionString string 1.0" "$P" || /usr/libexec/PlistBuddy -c "Set :CFBundleShortVersionString 1.0" "$P"
+          /usr/libexec/PlistBuddy -c "Set :CFBundleShortVersionString 1.0" "$P" || /usr/libexec/PlistBuddy -c "Add :CFBundleShortVersionString string 1.0" "$P"
           codesign --force --deep -s - "dist/Reset VP Christie.app"
+          EXE="dist/Reset VP Christie.app/Contents/MacOS/Reset VP Christie"
+          echo "EXE=$EXE" >> $GITHUB_ENV
           mkdir -p sortie
           ditto -c -k --keepParent "dist/Reset VP Christie.app" "sortie/Reset-VP-Christie-Mac.zip"
-      - name: Vérifier que l'appli démarre
-        run: |
-          "dist/Reset VP Christie.app/Contents/MacOS/Reset VP Christie" &
-          sleep 12
-          kill -0 $! && echo "L'appli tourne" && kill $!
-      - uses: actions/upload-artifact@v4
-        with: { name: mac, path: sortie/ }
 
-  windows:
-    runs-on: windows-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with: { python-version: "3.12" }
-      - run: pip install PySide6-Essentials==6.8.1 pyinstaller==6.11.1 pillow
-      - name: Test du moteur contre un faux VP
-        run: python tests/test_moteur.py
-      - name: Compilation
+      - name: Compilation Windows
+        if: matrix.nom == 'windows'
         run: |
           pyinstaller --noconfirm --onefile --windowed --name "Reset VP Christie" --icon icone.png --add-data "icone.png;." app.py
-          mkdir sortie
-          Compress-Archive -Path "dist/Reset VP Christie.exe" -DestinationPath "sortie/Reset-VP-Christie-Windows.zip"
-        shell: pwsh
-      - name: Vérifier que l'appli démarre
-        shell: pwsh
+          echo "EXE=dist/Reset VP Christie.exe" >> $GITHUB_ENV
+          mkdir -p sortie
+          cd dist && 7z a "../sortie/Reset-VP-Christie-Windows.zip" "Reset VP Christie.exe"
+
+      - name: Vérifier que l'appli compilée démarre
         run: |
-          $p = Start-Process "dist/Reset VP Christie.exe" -PassThru
-          Start-Sleep 15
-          if ($p.HasExited) { throw "L'appli s'est fermée" } else { "L'appli tourne"; Stop-Process $p }
+          "$EXE" --autotest &
+          PID=$!
+          for i in $(seq 1 60); do kill -0 $PID 2>/dev/null || break; sleep 1; done
+          if kill -0 $PID 2>/dev/null; then kill $PID; echo "::error title=appli-compilee::l'appli ne s'est pas fermée après l'auto-test"; exit 1; fi
+          wait $PID; CODE=$?
+          F="$HOME/Reset VP Christie - erreur.txt"
+          if [ $CODE -ne 0 ]; then
+            [ -f "$F" ] && echo "::error title=appli-compilee::$(tail -c 1500 "$F" | sed ':a;N;$!ba;s/\n/%0A/g')"
+            echo "::error title=appli-compilee::code de sortie $CODE"
+            exit 1
+          fi
+          echo "L'appli compilée démarre correctement"
+
       - uses: actions/upload-artifact@v4
-        with: { name: windows, path: sortie/ }
+        with: { name: "${{ matrix.nom }}", path: sortie/ }
 
   livrer:
-    needs: [mac, windows]
+    needs: fabriquer
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
