@@ -65,7 +65,22 @@ jobs:
           mkdir -p sortie
           cd dist && 7z a "../sortie/Reset-VP-Christie-Windows.zip" "Reset VP Christie.exe"
 
-      - name: Vérifier que l'appli compilée démarre
+      - name: Vérifier que l'appli compilée démarre (Windows)
+        if: matrix.nom == 'windows'
+        shell: pwsh
+        run: |
+          $p = Start-Process -FilePath "dist\Reset VP Christie.exe" -ArgumentList "--autotest" -PassThru
+          if (-not $p.WaitForExit(90000)) { Stop-Process $p -Force; Write-Output "::error title=appli-compilee::pas fermée après l'auto-test"; exit 1 }
+          $f = Join-Path $HOME "Reset VP Christie - erreur.txt"
+          if ($p.ExitCode -ne 0) {
+            if (Test-Path $f) { $t = (Get-Content $f -Raw) -replace "`r?`n", "%0A"; Write-Output "::error title=appli-compilee::$t" }
+            Write-Output "::error title=appli-compilee::code de sortie $($p.ExitCode)"
+            exit 1
+          }
+          "L'appli compilée démarre correctement"
+
+      - name: Vérifier que l'appli compilée démarre (Mac)
+        if: matrix.nom == 'mac'
         run: |
           "$EXE" --autotest &
           PID=$!
