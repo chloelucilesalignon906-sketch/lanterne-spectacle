@@ -1,12 +1,14 @@
 {
-  "suite": "2.56.1",
-  "date": "2026-12-02T16:21:09.216Z",
+  "suite": "2.57.0",
+  "date": "2026-12-05T15:39:57.777Z",
   "depuis": "2.24.0",
   "notes": [
-    "Lanterne Spectacle 2.56.1 : Lanterne Cam 1.17.1.",
-    "- Lanterne Cam : Tenveo, netteté (Sharpness), luminosité, contraste, saturation et teinte de 0 à 99 comme sur la page web de la caméra, dans l'onglet PTZ, partie Image (remplacent les curseurs VISCA 0-14 sur la Tenveo).",
-    "- Rappel 2.56.0 : moins de retard au pupitre (mouvements prioritaires, vitesse de départ du pan / tilt, mesure du retard), style d'image et balance des blancs en kelvins (2500-9000 K) sur la Tenveo, point auto puis manuel après un zoom, gain de la Tenveo de 0 à 99."
+    "Lanterne Spectacle 2.57.0 : Lanterne Son 1.7.0.",
+    "- Lanterne Son : timeline avec la forme d'onde dans les réglages d'un pad et pour la musique choisie de la playlist. Repère vert = où le son commence, repère rouge = où il s'arrête (à glisser, ou temps à taper) ; « Début ici » / « Fin ici » pendant l'écoute ; clic dans la forme d'onde pour aller à un endroit.",
+    "- Lanterne Son : départ différé d'un pad (jusqu'à 60 s après l'appui, avec décompte ; un nouvel appui l'annule).",
+    "- Lanterne Son : pause et reprise des pads (bouton ❚❚ en bas, ⇧ + touche, commandes son_pause / son_resume / son_pause_toggle) ; la touche du pad reprend un son en pause.",
+    "- Playlist synchronisée : le début et la fin choisis sont suivis par l'autre ordinateur (les deux en Son 1.7.0)."
   ],
-  "maj": "Lanterne-Spectacle-Mise-a-jour-2.56.1.lanternemaj",
-  "taille": 13825588
+  "maj": "Lanterne-Spectacle-Mise-a-jour-2.57.0.lanternemaj",
+  "taille": 13834599
 }
