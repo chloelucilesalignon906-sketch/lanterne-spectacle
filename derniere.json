@@ -1,18 +1,16 @@
 {
-  "suite": "2.59.0",
-  "date": "2026-12-06T13:18:47.766Z",
+  "suite": "2.60.0",
+  "date": "2026-12-06T19:57:15.945Z",
   "depuis": "2.24.0",
   "notes": [
-    "Lanterne Spectacle 2.59.0 : Lanterne Mapping 1.1.0.",
-    "- Copier, coller, dupliquer une surface (⌘C, ⌘V, ⌘D, ⌘X) : la copie arrive un peu décalée, avec sa piste et ses médias. Les mêmes touches copient les clips de la timeline (collés à la tête de lecture).",
-    "- Réglages du média de chaque clip : Étirer, Remplir, Adapter, Cadre libre (position, largeur, hauteur, rotation, miroir), Coins libres (perspective, pour plaquer le média sur l'architecture).",
-    "- Sur une grille : média déformé avec la grille, ou posé à plat et découpé par son contour.",
-    "- Recadrage, opacité, luminosité, contraste, saturation, teinte, flou, mélange (Ajouter, Écran, Produit, Incrustation) ; copier / coller les réglages d'un clip à l'autre.",
-    "- Outil Média (E) dans l'éditeur : déplacer, agrandir, étirer, allonger, déformer le média à la souris.",
-    "- Contient tout le reste de la 2.58.1 (Launcher 1.11.1, Player 1.14.0, Son 1.7.0)."
+    "Lanterne Spectacle 2.60.0 : Lanterne Cam 1.18.0.",
+    "- Pupitre Samsung SSC-1000 (adaptateur USB-RS485) : joystick, zoom, focus et iris. Bouton « Vitesse du SSC-1000 » dans les réglages du pupitre.",
+    "- Vitesse selon la force du joystick, très lente au départ, avec réglage de la vitesse maximum et de la douceur.",
+    "- Korg nanoPAD2 : les pads pilotent les caméras (vitesses, autofocus, luminosité, gain, presets, changement de caméra), au choix dans « Touches du pupitre ».",
+    "Contient tout le reste de la 2.59.0."
   ],
-  "maj": "Lanterne-Spectacle-Mise-a-jour-2.59.0.lanternemaj",
-  "taille": 16042810,
+  "maj": "Lanterne-Spectacle-Mise-a-jour-2.60.0.lanternemaj",
+  "taille": 16046842,
   "nouveaux": [
     "mapping"
   ]
