@@ -1,14 +1,18 @@
 {
-  "suite": "2.58.1",
-  "date": "2026-12-06T12:50:40.550Z",
+  "suite": "2.59.0",
+  "date": "2026-12-06T13:18:47.766Z",
   "depuis": "2.24.0",
   "notes": [
-    "Lanterne Spectacle 2.58.1 : Lanterne Launcher 1.11.1.",
-    "- Correction : Lanterne Mapping ne s'installait pas après la mise à jour 2.58.0 (« Invalid package … default_app.asar »). Le Launcher se met à jour, redémarre, puis installe Lanterne Mapping tout seul.",
-    "- Contient tout le reste de la 2.58.0 (Lanterne Mapping 1.0.0, Player 1.14.0, Son 1.7.0)."
+    "Lanterne Spectacle 2.59.0 : Lanterne Mapping 1.1.0.",
+    "- Copier, coller, dupliquer une surface (⌘C, ⌘V, ⌘D, ⌘X) : la copie arrive un peu décalée, avec sa piste et ses médias. Les mêmes touches copient les clips de la timeline (collés à la tête de lecture).",
+    "- Réglages du média de chaque clip : Étirer, Remplir, Adapter, Cadre libre (position, largeur, hauteur, rotation, miroir), Coins libres (perspective, pour plaquer le média sur l'architecture).",
+    "- Sur une grille : média déformé avec la grille, ou posé à plat et découpé par son contour.",
+    "- Recadrage, opacité, luminosité, contraste, saturation, teinte, flou, mélange (Ajouter, Écran, Produit, Incrustation) ; copier / coller les réglages d'un clip à l'autre.",
+    "- Outil Média (E) dans l'éditeur : déplacer, agrandir, étirer, allonger, déformer le média à la souris.",
+    "- Contient tout le reste de la 2.58.1 (Launcher 1.11.1, Player 1.14.0, Son 1.7.0)."
   ],
-  "maj": "Lanterne-Spectacle-Mise-a-jour-2.58.1.lanternemaj",
-  "taille": 16027156,
+  "maj": "Lanterne-Spectacle-Mise-a-jour-2.59.0.lanternemaj",
+  "taille": 16042810,
   "nouveaux": [
     "mapping"
   ]
