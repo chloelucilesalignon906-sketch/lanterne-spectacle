@@ -1,14 +1,17 @@
 {
-  "suite": "2.57.0",
-  "date": "2026-12-05T15:39:57.777Z",
+  "suite": "2.58.0",
+  "date": "2026-12-06T12:31:50.681Z",
   "depuis": "2.24.0",
   "notes": [
-    "Lanterne Spectacle 2.57.0 : Lanterne Son 1.7.0.",
-    "- Lanterne Son : timeline avec la forme d'onde dans les réglages d'un pad et pour la musique choisie de la playlist. Repère vert = où le son commence, repère rouge = où il s'arrête (à glisser, ou temps à taper) ; « Début ici » / « Fin ici » pendant l'écoute ; clic dans la forme d'onde pour aller à un endroit.",
-    "- Lanterne Son : départ différé d'un pad (jusqu'à 60 s après l'appui, avec décompte ; un nouvel appui l'annule).",
-    "- Lanterne Son : pause et reprise des pads (bouton ❚❚ en bas, ⇧ + touche, commandes son_pause / son_resume / son_pause_toggle) ; la touche du pad reprend un son en pause.",
-    "- Playlist synchronisée : le début et la fin choisis sont suivis par l'autre ordinateur (les deux en Son 1.7.0)."
+    "Lanterne Spectacle 2.58.0 : nouveau logiciel Lanterne Mapping 1.0.0, Lanterne Player 1.14.0, Lanterne Launcher 1.11.0.",
+    "- Nouveau : Lanterne Mapping, pour le mapping sur bâtiments. Surfaces déformables (grille), formes à nombreux points (plume, rectangle, courbes), détourage des fenêtres (trous noirs), lignes de bord visibles sur les projecteurs pour placer chaque point sur l'arête, mire, deux sorties avec fondu de bord, image de Lanterne Player, timeline façon logiciel de montage avec marqueurs GO. Pilotable sur le port 7617.",
+    "- Lanterne Mapping arrive avec cette mise à jour : Lanterne Launcher se met à jour, redémarre, puis installe Lanterne Mapping tout seul (sa tuile apparaît dans la liste).",
+    "- Lanterne Player : le conducteur prend le look d'une timeline de montage (règle de temps, piste V1, blocs avec nom, durée, fondu et sortie). Le fonctionnement (GO) ne change pas.",
+    "- Lanterne Launcher : tuile Lanterne Mapping ; un nouveau logiciel peut maintenant arriver par une mise à jour légère, sans zip."
   ],
-  "maj": "Lanterne-Spectacle-Mise-a-jour-2.57.0.lanternemaj",
-  "taille": 13834599
+  "maj": "Lanterne-Spectacle-Mise-a-jour-2.58.0.lanternemaj",
+  "taille": 16027218,
+  "nouveaux": [
+    "mapping"
+  ]
 }
