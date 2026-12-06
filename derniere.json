@@ -1,16 +1,14 @@
 {
-  "suite": "2.58.0",
-  "date": "2026-12-06T12:31:50.681Z",
+  "suite": "2.58.1",
+  "date": "2026-12-06T12:50:40.550Z",
   "depuis": "2.24.0",
   "notes": [
-    "Lanterne Spectacle 2.58.0 : nouveau logiciel Lanterne Mapping 1.0.0, Lanterne Player 1.14.0, Lanterne Launcher 1.11.0.",
-    "- Nouveau : Lanterne Mapping, pour le mapping sur bâtiments. Surfaces déformables (grille), formes à nombreux points (plume, rectangle, courbes), détourage des fenêtres (trous noirs), lignes de bord visibles sur les projecteurs pour placer chaque point sur l'arête, mire, deux sorties avec fondu de bord, image de Lanterne Player, timeline façon logiciel de montage avec marqueurs GO. Pilotable sur le port 7617.",
-    "- Lanterne Mapping arrive avec cette mise à jour : Lanterne Launcher se met à jour, redémarre, puis installe Lanterne Mapping tout seul (sa tuile apparaît dans la liste).",
-    "- Lanterne Player : le conducteur prend le look d'une timeline de montage (règle de temps, piste V1, blocs avec nom, durée, fondu et sortie). Le fonctionnement (GO) ne change pas.",
-    "- Lanterne Launcher : tuile Lanterne Mapping ; un nouveau logiciel peut maintenant arriver par une mise à jour légère, sans zip."
+    "Lanterne Spectacle 2.58.1 : Lanterne Launcher 1.11.1.",
+    "- Correction : Lanterne Mapping ne s'installait pas après la mise à jour 2.58.0 (« Invalid package … default_app.asar »). Le Launcher se met à jour, redémarre, puis installe Lanterne Mapping tout seul.",
+    "- Contient tout le reste de la 2.58.0 (Lanterne Mapping 1.0.0, Player 1.14.0, Son 1.7.0)."
   ],
-  "maj": "Lanterne-Spectacle-Mise-a-jour-2.58.0.lanternemaj",
-  "taille": 16027218,
+  "maj": "Lanterne-Spectacle-Mise-a-jour-2.58.1.lanternemaj",
+  "taille": 16027156,
   "nouveaux": [
     "mapping"
   ]
