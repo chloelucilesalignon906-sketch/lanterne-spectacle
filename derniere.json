@@ -1,17 +1,14 @@
 {
-  "suite": "2.61.0",
-  "date": "2026-12-07T15:36:01.751Z",
+  "suite": "2.61.1",
+  "date": "2026-12-07T16:33:21.702Z",
   "depuis": "2.24.0",
   "notes": [
-    "Lanterne Spectacle 2.61.0 : Lanterne Cam 1.19.0.",
-    "- Nouveau boîtier SIDE-KEYBOARD (16 boutons et 3 molettes, sur Mac) : au choix avec le Korg nanoPAD2 pour accompagner le pupitre.",
-    "- Chaque molette se règle à part : ce qu'elle fait quand on la tourne (focus, zoom, luminosité…) et quand on appuie dessus.",
-    "- Fenêtre Pupitre en trois onglets : Pupitre, SIDE-KEYBOARD, Korg nanoPAD2, chacun avec ses seuls réglages.",
-    "- Sur Mac, le SIDE-KEYBOARD demande l'autorisation « Surveillance de l'entrée » pour Lanterne Cam (Réglages Système, Confidentialité et sécurité).",
-    "Contient tout le reste de la 2.60.0."
+    "Lanterne Spectacle 2.61.1 : Lanterne Cam 1.19.1.",
+    "- SIDE-KEYBOARD : réglage de la luminosité des LED, dans la fenêtre Pupitre, onglet SIDE-KEYBOARD (Mac).",
+    "Contient tout le reste de la 2.61.0."
   ],
-  "maj": "Lanterne-Spectacle-Mise-a-jour-2.61.0.lanternemaj",
-  "taille": 16054109,
+  "maj": "Lanterne-Spectacle-Mise-a-jour-2.61.1.lanternemaj",
+  "taille": 16054864,
   "nouveaux": [
     "mapping"
   ]
