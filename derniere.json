@@ -1,14 +1,17 @@
 {
-  "suite": "2.61.1",
-  "date": "2026-12-07T16:33:21.702Z",
+  "suite": "2.61.2",
+  "date": "2026-12-07T16:58:45.828Z",
   "depuis": "2.24.0",
   "notes": [
-    "Lanterne Spectacle 2.61.1 : Lanterne Cam 1.19.1.",
-    "- SIDE-KEYBOARD : réglage de la luminosité des LED, dans la fenêtre Pupitre, onglet SIDE-KEYBOARD (Mac).",
-    "Contient tout le reste de la 2.61.0."
+    "Lanterne Spectacle 2.61.2 : Lanterne Cam 1.19.2.",
+    "- SIDE-KEYBOARD : les appuis sur les boutons ne se perdent plus (défaut de la 2.61.1) ; le réglage de la luminosité des LED, qui en était la cause, est retiré.",
+    "- Le message en bas de l'écran s'affiche même quand une fenêtre de réglage est ouverte ; avec le SIDE-KEYBOARD, il dit si la caméra est injoignable.",
+    "- SIDE-KEYBOARD : les boutons de vitesse du zoom font bouger le curseur de la caméra.",
+    "- SIDE-KEYBOARD : message quand le boîtier se débranche, et reprise plus rapide quand il revient.",
+    "Contient tout le reste de la 2.61.1."
   ],
-  "maj": "Lanterne-Spectacle-Mise-a-jour-2.61.1.lanternemaj",
-  "taille": 16054864,
+  "maj": "Lanterne-Spectacle-Mise-a-jour-2.61.2.lanternemaj",
+  "taille": 16054706,
   "nouveaux": [
     "mapping"
   ]
