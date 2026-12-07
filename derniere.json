@@ -1,16 +1,17 @@
 {
-  "suite": "2.60.0",
-  "date": "2026-12-06T19:57:15.945Z",
+  "suite": "2.61.0",
+  "date": "2026-12-07T15:36:01.751Z",
   "depuis": "2.24.0",
   "notes": [
-    "Lanterne Spectacle 2.60.0 : Lanterne Cam 1.18.0.",
-    "- Pupitre Samsung SSC-1000 (adaptateur USB-RS485) : joystick, zoom, focus et iris. Bouton « Vitesse du SSC-1000 » dans les réglages du pupitre.",
-    "- Vitesse selon la force du joystick, très lente au départ, avec réglage de la vitesse maximum et de la douceur.",
-    "- Korg nanoPAD2 : les pads pilotent les caméras (vitesses, autofocus, luminosité, gain, presets, changement de caméra), au choix dans « Touches du pupitre ».",
-    "Contient tout le reste de la 2.59.0."
+    "Lanterne Spectacle 2.61.0 : Lanterne Cam 1.19.0.",
+    "- Nouveau boîtier SIDE-KEYBOARD (16 boutons et 3 molettes, sur Mac) : au choix avec le Korg nanoPAD2 pour accompagner le pupitre.",
+    "- Chaque molette se règle à part : ce qu'elle fait quand on la tourne (focus, zoom, luminosité…) et quand on appuie dessus.",
+    "- Fenêtre Pupitre en trois onglets : Pupitre, SIDE-KEYBOARD, Korg nanoPAD2, chacun avec ses seuls réglages.",
+    "- Sur Mac, le SIDE-KEYBOARD demande l'autorisation « Surveillance de l'entrée » pour Lanterne Cam (Réglages Système, Confidentialité et sécurité).",
+    "Contient tout le reste de la 2.60.0."
   ],
-  "maj": "Lanterne-Spectacle-Mise-a-jour-2.60.0.lanternemaj",
-  "taille": 16046842,
+  "maj": "Lanterne-Spectacle-Mise-a-jour-2.61.0.lanternemaj",
+  "taille": 16054109,
   "nouveaux": [
     "mapping"
   ]
