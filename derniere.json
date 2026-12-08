@@ -1,21 +1,17 @@
 {
-  "suite": "2.62.0",
-  "date": "2026-12-07T22:57:55.571Z",
+  "suite": "2.63.0",
+  "date": "2026-12-08T14:09:00.584Z",
   "depuis": "2.24.0",
   "notes": [
-    "Lanterne Spectacle 2.62.0 : Lanterne Player 1.15.0, la grille remplace le conducteur.",
-    "- Grille à la façon d'un logiciel de VJ : des couches (lignes) et des colonnes, avec des cases toutes de la même taille. 3 couches et 10 colonnes au départ, « + Colonne » et « + Couche » en ajoutent autant qu'on veut.",
-    "- On glisse dans les cases des clips de la banque ou des fichiers du Finder ; glisser une case la déplace (⌥ : la copie).",
-    "- Une seule case joue à la fois par couche, les couches se superposent (C1 au fond). GO (Espace) lance la colonne préparée ; ▶ ou un double-clic sur l'en-tête la lance tout de suite ; un double-clic sur une case la lance seule.",
-    "- Chaque couche : opacité, vider, masquer, solo. Chaque case : fondu ou coupure, durée d'affichage, fin (rester, boucler, vider, case suivante, colonne suivante), « Ignorer le GO colonne », sortie vidéo.",
-    "- Tailles réglables : largeur des colonnes, hauteur des lignes (⌘ + molette pour tout), hauteur des écrans (la grille prend toute la place en dessous), largeur du panneau de droite.",
-    "- Écrans plus grands : la barre Son est retirée (elle ne revient que pendant qu'un son joue), la barre Programme est deux fois moins haute et collée sous les écrans, GO / CUT / T-bar / NOIR tiennent entre les deux écrans.",
-    "- La banque passe dans le panneau de droite : onglet « Médias » pour les clips à glisser dans la grille, onglet « Réglages » pour la case, la colonne, la couche ou le clip choisi (un clic sur une case ouvre Réglages tout seul ; ⇧⌘B passe de l'un à l'autre).",
-    "- Les spectacles faits avec le conducteur s'ouvrent dans la grille : chaque élément devient une colonne, ses éléments superposés vont sur les couches du dessus. Les commandes Companion du conducteur pilotent les colonnes.",
-    "- Contient tout le reste de la 2.61.2 (Cam 1.19.2, Mapping 1.1.0)."
+    "Lanterne Spectacle 2.63.0 : Lanterne Mapping 1.2.0, banque d'effets.",
+    "- Nouveau bouton « ✦ Effets » à côté de « + Couleur » dans les Médias : une banque de 50 effets calculés en direct, rangés en Météo, Feu, Fête, Lumière, Espace et Abstrait (neige, tempête, pluie, orage, brouillard, feuilles, pétales, flammes, feu de camp, braises, étincelles, fumée, confettis, feu d'artifice, pluie d'or, lucioles, bokeh, rayons, hyperespace, galaxie, néon rétro, plasma, éclairs…).",
+    "- Chaque effet existe aussi en image fixe (bouton « Images fixes »), et s'exporte en PNG 4K.",
+    "- Réglages : densité, vitesse, taille, netteté (de net à très flou), teinte, luminosité ; déformation : ondulation, nombre de vagues, étirement, rotation, symétrie (miroir ou 4 quarts) ; fond noir ou transparent (l'effet se pose sur les pistes du dessous).",
+    "- Un effet se glisse sur une piste comme une vidéo (30 s par défaut, sans fin) ; chaque clip garde ses propres réglages dans le panneau de droite, avec « Image fixe » et « Autre image ».",
+    "- Les effets sont calculés à la taille de leur surface : jamais déformés ni flous, même en 4K, et presque rien à télécharger."
   ],
-  "maj": "Lanterne-Spectacle-Mise-a-jour-2.62.0.lanternemaj",
-  "taille": 15415381,
+  "maj": "Lanterne-Spectacle-Mise-a-jour-2.63.0.lanternemaj",
+  "taille": 15441489,
   "nouveaux": [
     "mapping"
   ]
