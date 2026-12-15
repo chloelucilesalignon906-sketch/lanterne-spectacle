@@ -1,20 +1,17 @@
 {
-  "suite": "2.64.0",
-  "date": "2026-12-15T11:13:42.213Z",
+  "suite": "2.65.0",
+  "date": "2026-12-15T11:26:44.194Z",
   "depuis": "2.24.0",
   "notes": [
-    "Lanterne Spectacle 2.64.0 : nouveau logiciel Lanterne Questions 1.0.0.",
-    "- Le public scanne un code QR et envoie ses questions depuis son téléphone, sans rien installer (le téléphone doit être sur le même Wi-Fi que l'ordinateur).",
-    "- Modération : valider, rejeter, mettre en attente, épingler, modifier le texte ; les spectateurs votent pour les questions validées, la plus demandée remonte en tête.",
-    "- Écran public (fenêtre de sortie) : invitation avec le QR, question en grand, liste des questions, sondage en barres ou camembert, quiz avec bonne réponse et classement ; fonds dégradé, uni, noir, vert ou bleu (incrustation).",
-    "- Sondages et quiz en direct : ouverture, fermeture, révélation de la bonne réponse, classement des participants.",
-    "- Envoi de la question au Titrage (bandeau) et au Prompteur (en bas de l'écran du présentateur).",
-    "- Lanterne Prompteur 1.3.0 : réglage « Question du public en bas de l'écran ».",
-    "- Lanterne FDR 1.17.0 : bouton « + Questions », cues Questions (ouvrir, montrer la meilleure, suivante, sondage, révéler, classement…).",
-    "- Lanterne Launcher 1.12.0 : nouvelle tuile Lanterne Questions, installée automatiquement avec cette mise à jour."
+    "Lanterne Spectacle 2.65.0 : Lanterne Questions 1.1.0, importer un quiz.",
+    "- Nouveau bouton « Importer un quiz… » sous la liste des sondages et quiz (et Fichier > Importer un quiz, ⇧⌘I) : les questions tapées à l'avance dans un fichier texte (.txt), Word (.docx), LibreOffice (.odt) ou RTF deviennent des quiz d'un coup. On peut aussi coller le texte directement.",
+    "- La question d'abord, puis ses réponses une par ligne (a) b) c), A. B. C., 1) 2) 3), tirets ou rien), une ligne vide entre deux questions. Les listes automatiques de Word sont comprises.",
+    "- Bonne réponse : une étoile * au bout de la ligne, une ligne « Réponse : b » (ou « Réponse : Canberra ») sous les réponses, ou la réponse mise en gras, surlignée ou en couleur dans Word.",
+    "- Un aperçu montre ce qui a été compris avant de créer : un clic sur une réponse la marque bonne ; une question sans bonne réponse devient un sondage ; points par bonne réponse au choix.",
+    "- Fichier > Enregistrer un modèle de quiz : un exemple à ouvrir dans Word ou TextEdit."
   ],
-  "maj": "Lanterne-Spectacle-Mise-a-jour-2.64.0.lanternemaj",
-  "taille": 17345444,
+  "maj": "Lanterne-Spectacle-Mise-a-jour-2.65.0.lanternemaj",
+  "taille": 17359082,
   "nouveaux": [
     "mapping",
     "questions"
