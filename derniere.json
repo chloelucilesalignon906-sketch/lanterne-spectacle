@@ -1,17 +1,24 @@
 {
-  "suite": "2.65.0",
-  "date": "2026-12-15T11:26:44.194Z",
+  "suite": "2.67.0",
+  "date": "2026-12-17T15:10:29.806Z",
   "depuis": "2.24.0",
   "notes": [
-    "Lanterne Spectacle 2.65.0 : Lanterne Questions 1.1.0, importer un quiz.",
-    "- Nouveau bouton « Importer un quiz… » sous la liste des sondages et quiz (et Fichier > Importer un quiz, ⇧⌘I) : les questions tapées à l'avance dans un fichier texte (.txt), Word (.docx), LibreOffice (.odt) ou RTF deviennent des quiz d'un coup. On peut aussi coller le texte directement.",
-    "- La question d'abord, puis ses réponses une par ligne (a) b) c), A. B. C., 1) 2) 3), tirets ou rien), une ligne vide entre deux questions. Les listes automatiques de Word sont comprises.",
-    "- Bonne réponse : une étoile * au bout de la ligne, une ligne « Réponse : b » (ou « Réponse : Canberra ») sous les réponses, ou la réponse mise en gras, surlignée ou en couleur dans Word.",
-    "- Un aperçu montre ce qui a été compris avant de créer : un clic sur une réponse la marque bonne ; une question sans bonne réponse devient un sondage ; points par bonne réponse au choix.",
-    "- Fichier > Enregistrer un modèle de quiz : un exemple à ouvrir dans Word ou TextEdit."
+    "Lanterne Spectacle 2.67.0 : fiabilité du réseau et des liaisons, suite de l'audit.",
+    "- Lanterne Cam 1.19.4 : une caméra IP (RTSP) qui coupe pendant la connexion ne laisse plus de ports ouverts ni de double reconnexion ; si le port 7604 est déjà pris, Cam réessaie toutes les 5 s ; Multiview : cases 10 à 12 en grand depuis Companion.",
+    "- Lanterne Mélangeur 1.5.3 : même nouvel essai si le port 7605 est déjà pris.",
+    "- Lanterne FDR 1.17.2 : un logiciel placé sur un autre ordinateur qui ne s'annonce plus n'est plus relié par erreur au logiciel de ce Mac ; un code refusé n'est plus renvoyé en boucle.",
+    "- Lanterne Son 1.7.2 (playlist synchronisée) : un ordinateur qui suit et ne répond plus est retiré au bout de 6 s ; une copie de musique coupée en route libère le fichier.",
+    "- Lanterne Questions 1.1.2 : limites par adresse sur les votes et réponses (un seul téléphone ne peut plus bourrer les votes), adresses piégées refusées proprement, fichier Word piégé refusé, minuteur de sondage fiable après une modification.",
+    "- Lanterne VP 1.3.3 : page téléphone mieux protégée (code tiré au hasard sûr, attente de plus en plus longue après des codes faux).",
+    "- Code à 4 chiffres de tous les logiciels : après 10 codes faux, attente de 1 min, puis 5 min, puis 30 min.",
+    "- Lanterne Player 1.15.2 : « GO » et « CUT » de Companion font comme les boutons de la régie (case, colonne de la grille ou clip).",
+    "- Lanterne PPT 1.10.4 : n'ouvre que des diaporamas quand on lui demande d'ouvrir un fichier par le réseau.",
+    "- Lanterne Launcher 1.12.1 : « Nouveau projet » peut inclure Lanterne Questions ; une suite installée en entier plus récente ne propose plus une mise à jour déjà faite.",
+    "- « À propos » de chaque logiciel affiche son vrai numéro de version.",
+    "- Module Companion 2.22.0 (à installer à part) : Lanterne Questions (questions, sondages, quiz, écran public), grille de Lanterne Player (case, couche, opacité), pause des sons, multi-rec ISO, Cam (noir, remise à zéro, image d'une case du Multiview, disposition personnalisée), Super Source jusqu'à 8 fenêtres."
   ],
-  "maj": "Lanterne-Spectacle-Mise-a-jour-2.65.0.lanternemaj",
-  "taille": 17359082,
+  "maj": "Lanterne-Spectacle-Mise-a-jour-2.67.0.lanternemaj",
+  "taille": 17378259,
   "nouveaux": [
     "mapping",
     "questions"
