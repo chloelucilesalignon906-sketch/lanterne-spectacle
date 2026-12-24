@@ -1,14 +1,19 @@
 {
-  "suite": "2.69.0",
-  "date": "2026-12-24T07:52:11.551Z",
+  "suite": "2.70.0",
+  "date": "2026-12-24T12:55:08.833Z",
   "depuis": "2.24.0",
   "notes": [
-    "Lanterne Spectacle 2.69.0 : ajouter un logiciel à un projet déjà créé.",
-    "- Lanterne FDR 1.19.0 : « Logiciels du projet… » (menu Fichier, ou bouton de la fenêtre Projet) ajoute un logiciel oublié à la création, par exemple Lanterne Son : il s'ouvre tout de suite et entre dans le projet et dans sa sauvegarde.",
-    "- Un logiciel décoché sort du projet mais reste ouvert ; sa dernière sauvegarde est gardée dans le projet et revient si on le recoche."
+    "Lanterne Spectacle 2.70.0 : « Réseau » dans Lanterne Launcher, pour trouver l'adresse IP de tous les appareils.",
+    "Lanterne Launcher 1.14.0 : « Réseau », dans la colonne de gauche. C'est Radar Wi-Fi, refait et intégré : tous les appareils du réseau (Wi-Fi ou câble) avec leur adresse IP, leur nom, leur type, leur marque et leur modèle, en une douzaine de secondes.",
+    "Caméras, vidéoprojecteurs, consoles, boîtiers NDI, Art-Net, imprimantes et ordinateurs de la suite sont reconnus, même quand le Mac cache l'adresse matérielle des appareils (macOS 27).",
+    "Fiche de chaque appareil : copier l'adresse, ouvrir sa page web, ping en direct, services, et un nom à toi si tu veux.",
+    "Plan des adresses : une adresse libre est proposée pour un nouvel appareil ; deux appareils sur la même adresse sont signalés.",
+    "« Surveiller » un appareil important : s'il ne répond plus, un bandeau et une notification le disent en quelques secondes, sans son.",
+    "Chaque réseau est reconnu et gardé avec les noms que tu as donnés ; l'historique de Radar Wi-Fi est repris au premier lancement.",
+    "Au premier « Analyser », le Mac demande l'accès au réseau local : accepte."
   ],
-  "maj": "Lanterne-Spectacle-Mise-a-jour-2.69.0.lanternemaj",
-  "taille": 19251907,
+  "maj": "Lanterne-Spectacle-Mise-a-jour-2.70.0.lanternemaj",
+  "taille": 19890385,
   "nouveaux": [
     "mapping",
     "questions"
