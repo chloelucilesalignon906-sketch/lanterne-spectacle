@@ -1,16 +1,19 @@
 {
-  "version": "1.5.0",
-  "date": "2026-11-16",
+  "version": "1.6.0",
+  "date": "2026-12-24",
   "notes": [
-    "Banque reste ouverte en tâche de fond : fermer la fenêtre ne la quitte plus (icône dans la barre des menus ou près de l'horloge pour la rouvrir ou la quitter)",
-    "Banque s'ouvre toute seule au démarrage du Mac ou du PC, sans fenêtre (Réglages pour changer)"
+    "Nouvelle présentation : le même visuel que la suite Lanterne, avec les 15 skins choisis dans Lanterne Launcher",
+    "Une fiche à droite montre ce qui est choisi, avec son image ; les fichiers s’affichent en liste ou en images",
+    "Filtre par le nom (⌘F ou Ctrl+F), clic droit sur un fichier, un onglet ou un intervenant, place libre sur le disque",
+    "Messages d’erreur plus clairs quand un ordinateur ne répond plus ou quand le disque est plein",
+    "Nouvelle icône : sur Mac, Banque redémarre une deuxième fois toute seule pour la poser"
   ],
-  "maj": "Banque-1.5.0.banquemaj",
-  "taille": 122029,
+  "maj": "Banque-1.6.0.banquemaj",
+  "taille": 723528,
   "moteur": "44",
   "zips": [
-    "Banque-Installation-Mac-1.5.0.zip",
-    "Banque-Installation-Mac-Intel-1.5.0.zip",
-    "Banque-Installation-Windows-1.5.0.zip"
+    "Banque-Installation-Mac-1.6.0.zip",
+    "Banque-Installation-Mac-Intel-1.6.0.zip",
+    "Banque-Installation-Windows-1.6.0.zip"
   ]
 }
