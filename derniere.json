@@ -1,0 +1,18 @@
+{
+  "date" : "2026-12-24T23:41:10Z",
+  "depuis" : "1.3.0",
+  "installateurs" : {
+    "arm64" : "Suite-Pigment-1.3.0-Apple-Silicon.pkg",
+    "x86_64" : "Suite-Pigment-1.3.0-Intel.pkg"
+  },
+  "maj" : "Suite-Pigment-Mise-a-jour-1.3.0.pigmentmaj",
+  "notes" : [
+    "Suite Pigment 1.3.0 : Plateau, les plans de scène en 2D et en 3D.",
+    "- Nouvelle appli, Plateau : plans de lumière, de structure et de scène, avec plus de 2 200 projecteurs de 194 marques.",
+    "- Plateau : unité de mesure au choix (mètres, centimètres ou millimètres) et cotes automatiques entre les projecteurs.",
+    "- Plateau : export en PDF à l'échelle, en DXF pour AutoCAD et en MVR pour les consoles lumière.",
+    "- Atelier : une quatrième carte pour Plateau, et les prochaines mises à jour pourront ajouter une appli toutes seules."
+  ],
+  "suite" : "1.3.0",
+  "taille" : 633020
+}
