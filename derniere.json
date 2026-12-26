@@ -1,23 +1,21 @@
 {
-  "suite": "2.71.0",
-  "date": "2026-12-26T08:09:45.291Z",
+  "suite": "2.73.0",
+  "date": "2026-12-26T10:44:13.488Z",
   "depuis": "2.24.0",
   "notes": [
-    "Lanterne Spectacle 2.71.0 : corrections, après la relecture de toute la suite.",
-    "Un écran se débranche en plein direct : Lanterne Player, Timer, Prompteur, Questions et Mapping gardent l'écran que tu as choisi. Leur image ne part plus sur un autre écran, ne couvre plus ta régie, et se remet en place toute seule quand l'écran revient. PPT, Titrage, Infodécor et Cam retrouvent aussi leur écran quand l'ordinateur lui a donné un autre numéro.",
-    "Lanterne Rec et Stream 1.4.1 : un second clic pendant que le disque se réveille n'abîme plus l'enregistrement, le bouton affiche « Démarrage… ». Un disque débranché est signalé par son nom.",
-    "Lanterne Player 1.16.1 : un spectacle qui ne peut pas être enregistré (clé retirée, disque plein ou protégé) est signalé tout de suite, avec la raison. La croix « Vider la couche » marche en mode Spectacle.",
-    "Lanterne Questions 1.2.1 : tous les téléphones du public sont acceptés, même s'ils arrivent par la même adresse (box ou routeur). « Relié » s'affiche seulement quand Titrage ou Prompteur répond vraiment. « Rejeter » marche en mode Spectacle.",
-    "Lanterne Cam 1.20.1 : retirer une caméra ne change plus l'image à l'antenne ni l'aperçu. Celle qui est à l'antenne ne peut pas être retirée.",
-    "Code à 4 chiffres faux : il n'est plus renvoyé sans fin, et les autres logiciels du même ordinateur ne sont plus bloqués.",
-    "Lanterne Son 1.8.1 : supprimer une page vide pendant qu'un son joue ne fige plus rien, le son suit sa page.",
-    "Lanterne FDR 1.19.1 et Prompteur 1.4.1 : un export en PDF ou en texte qui échoue le dit, avec la raison.",
-    "Tous les logiciels : si leur port est encore occupé au démarrage, ils réessaient toutes les 5 secondes, FDR et le Stream Deck les retrouvent. Une commande du menu choisie pendant un rechargement n'est plus perdue. Les messages d'erreur du disque sont en français.",
-    "La charge de l'ordinateur compte aussi Lanterne Mapping et Lanterne Questions.",
-    "Module Companion 2.22.1, à importer à part : un code faux n'est plus renvoyé sans fin, et les lettres accentuées s'affichent toujours bien."
+    "Lanterne Spectacle 2.73.0 : « Check-up » dans Lanterne Launcher, pour savoir d'un clic si tout est prêt avant le spectacle. Et Lanterne Mapping se pilote depuis FDR, Companion et le Stream Deck.",
+    "Lanterne Launcher 1.16.0 : « Check-up » est dans la colonne de gauche, sous « Réseau ». Vert, tout va bien. Orange, à vérifier. Rouge, à régler. Chaque ligne dit quoi faire et mène au bon réglage.",
+    "Le check-up regarde l'ordinateur (disques, batterie, mise en veille, charge), les écrans et le son (branchés, résolution, sorties ouvertes, sortie audio), les logiciels (version, ce que chacun signale, autorisations) et le projet en cours (médias introuvables, vidéoprojecteurs, caméras et mélangeur qui ne répondent pas).",
+    "« Retenir » garde l'installation du jour : la prochaine fois, le check-up dit ce qui a changé. « Ignorer » met une ligne de côté jusqu'au lendemain.",
+    "Le check-up ne change jamais rien tout seul. En mode Spectacle, il ne part que si tu le demandes et il reste léger.",
+    "Lanterne FDR 1.20.0 : cues Mapping (bouton « + » d'une ligne). Lancer le montage depuis le début ou à partir d'un marqueur, GO après un arrêt, se placer à un marqueur sans lancer, pause, stop, noir, ouvrir ou fermer les sorties. Un marqueur renommé ou déplacé dans Mapping reste relié à sa cue. S'il est supprimé, la cue passe en rouge et ne lance rien à sa place.",
+    "« Dans les logiciels » suit le montage : marqueur en cours, temps restant, prochain arrêt, attente d'un GO, sorties ouvertes. « Arrêter les cues » et « Remise à zéro » passent Mapping au noir, puis au début. Mapping entre dans les projets et dans le contrôle avant spectacle.",
+    "Lanterne Mapping 1.4.0 : plus d'éclair noir sur la façade quand on saute à un autre moment du montage, quand on fait glisser la tête de lecture ou quand une vidéo rattrape un retard. Le bouton Noir, lui, n'attend jamais. Un GO de trop à la fin ne relance plus le montage depuis le début. L'écran ne se met plus en veille tant qu'une sortie est ouverte.",
+    "« Nouveau projet », dans le Launcher, propose aussi Lanterne Mapping.",
+    "Module Companion 2.23.0, à importer à part : tout pour piloter Mapping. Une page « MAPPING » est prête pour le Stream Deck XL."
   ],
-  "maj": "Lanterne-Spectacle-Mise-a-jour-2.71.0.lanternemaj",
-  "taille": 19950025,
+  "maj": "Lanterne-Spectacle-Mise-a-jour-2.73.0.lanternemaj",
+  "taille": 20013000,
   "nouveaux": [
     "mapping",
     "questions"
