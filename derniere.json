@@ -1,19 +1,19 @@
 {
-  "date" : "2026-12-26T06:42:53Z",
+  "date" : "2026-12-26T07:42:31Z",
   "depuis" : "1.3.0",
   "installateurs" : {
-    "arm64" : "Suite-Pigment-1.5.0-Apple-Silicon.pkg",
-    "x86_64" : "Suite-Pigment-1.5.0-Intel.pkg"
+    "arm64" : "Suite-Pigment-1.6.0-Apple-Silicon.pkg",
+    "x86_64" : "Suite-Pigment-1.6.0-Intel.pkg"
   },
-  "maj" : "Suite-Pigment-Mise-a-jour-1.5.0.pigmentmaj",
+  "maj" : "Suite-Pigment-Mise-a-jour-1.6.0.pigmentmaj",
   "notes" : [
-    "Suite Pigment 1.5.0 : Platine pour le son, Pochoir pour les affiches et les titres.",
-    "- Nouvelle appli, Platine : couper un son, nettoyer le bruit, égaliser le volume et mixer plusieurs pistes.",
-    "- Platine : « Tout sauf la voix » enlève le clavier, la rue ou la musique de fond, et un bouton envoie le résultat dans Pellicule.",
-    "- Nouvelle appli, Pochoir : affiches, visuels pour les réseaux et titres animés, avec 20 modèles et 16 formats.",
-    "- Pochoir : export en PNG, JPEG, PDF pour l'imprimeur, MP4 et MOV transparent.",
-    "- Atelier : une carte pour chaque nouvelle appli."
+    "Suite Pigment 1.6.0 : tes titres et tes logos se posent par-dessus tes vidéos.",
+    "- Pellicule : nouvelle piste « Habillage » pour poser un titre animé, un logo ou une photo par-dessus la vidéo, à la taille et à l'endroit que tu veux.",
+    "- Pellicule : un montage sans aucun son s'exporte maintenant sans erreur.",
+    "- Pellicule : les couleurs exportées sont celles de tes vidéos d'origine. Avant, elles sortaient un peu trop claires.",
+    "- Pochoir : le bouton « Pellicule » pose un titre au fond transparent directement par-dessus l'image.",
+    "- Pochoir : une vidéo ne commence plus par un reste de la vidéo précédente, et les lettres ne dépassent plus de leur étiquette."
   ],
-  "suite" : "1.5.0",
-  "taille" : 41878287
+  "suite" : "1.6.0",
+  "taille" : 42379539
 }
