@@ -1,17 +1,17 @@
-# Banque 1.6.0
+# Banque 1.6.1
 
-Branche lue par Banque (1.3.0 et plus) pour ses mises à jour : `derniere.json` annonce la dernière version, `Banque-1.6.0.banquemaj` est la mise à jour signée qui s’installe depuis Banque.
+Branche lue par Banque (1.3.0 et plus) pour ses mises à jour : `derniere.json` annonce la dernière version, `Banque-1.6.1.banquemaj` est la mise à jour signée qui s’installe depuis Banque.
 
 Première installation, ou nouveau moteur : zips complets ci-dessous (dézipper, puis suivre le LISEZMOI).
 
-- [Banque-Installation-Mac-1.6.0.zip](Banque-Installation-Mac-1.6.0.zip)
-- [Banque-Installation-Mac-Intel-1.6.0.zip](Banque-Installation-Mac-Intel-1.6.0.zip)
-- [Banque-Installation-Windows-1.6.0.zip](Banque-Installation-Windows-1.6.0.zip)
+- [Banque-Installation-Mac-1.6.1.zip](Banque-Installation-Mac-1.6.1.zip)
+- [Banque-Installation-Mac-Intel-1.6.1.zip](Banque-Installation-Mac-Intel-1.6.1.zip)
+- [Banque-Installation-Windows-1.6.1.zip](Banque-Installation-Windows-1.6.1.zip)
 
 Nouveautés :
 
-- Nouvelle présentation : le même visuel que la suite Lanterne, avec les 15 skins choisis dans Lanterne Launcher
-- Une fiche à droite montre ce qui est choisi, avec son image ; les fichiers s’affichent en liste ou en images
-- Filtre par le nom (⌘F ou Ctrl+F), clic droit sur un fichier, un onglet ou un intervenant, place libre sur le disque
-- Messages d’erreur plus clairs quand un ordinateur ne répond plus ou quand le disque est plein
-- Nouvelle icône : sur Mac, Banque redémarre une deuxième fois toute seule pour la poser
+- Une vidéo refaite sous le même nom n'est plus jamais mélangée avec l'ancienne : si un transfert coupé reprend et que le fichier a changé, Banque recommence depuis le début
+- Une vidéo en cours d'export sur l'autre ordinateur est signalée au lieu d'être copiée à moitié
+- Le même fichier récupéré deux fois en même temps : les deux demandes aboutissent
+- Disque plein ou fichier illisible pendant un ajout : Banque le dit, avec le nom du fichier et la raison
+- Un fichier qui ne peut pas aller à la corbeille est signalé, et reste dans ta banque
