@@ -1,18 +1,19 @@
 {
-  "date" : "2026-12-25T22:55:17Z",
+  "date" : "2026-12-26T06:42:53Z",
   "depuis" : "1.3.0",
   "installateurs" : {
-    "arm64" : "Suite-Pigment-1.4.0-Apple-Silicon.pkg",
-    "x86_64" : "Suite-Pigment-1.4.0-Intel.pkg"
+    "arm64" : "Suite-Pigment-1.5.0-Apple-Silicon.pkg",
+    "x86_64" : "Suite-Pigment-1.5.0-Intel.pkg"
   },
-  "maj" : "Suite-Pigment-Mise-a-jour-1.4.0.pigmentmaj",
+  "maj" : "Suite-Pigment-Mise-a-jour-1.5.0.pigmentmaj",
   "notes" : [
-    "Suite Pigment 1.4.0 : Pressoir compresse dans beaucoup plus de formats.",
-    "- Pressoir : 10 formats de fichier (MP4, MOV, M4V, MKV, WebM, AVI, MPEG-TS, MXF, MPEG et GIF animé).",
-    "- Pressoir : 21 codecs vidéo, dont H.264, HEVC, AV1, VP9, VP8, ProRes, DNxHR, CineForm et FFV1 sans perte.",
-    "- Pressoir : 12 codecs audio, dont AAC, HE-AAC, Opus, Vorbis, MP3, AC-3, FLAC et ALAC.",
-    "- Pressoir : 14 préréglages et des réglages avancés (2 passes, débit constant, vitesse d'encodage, 10 bits, débruitage, désentrelacement, volume normalisé…)."
+    "Suite Pigment 1.5.0 : Platine pour le son, Pochoir pour les affiches et les titres.",
+    "- Nouvelle appli, Platine : couper un son, nettoyer le bruit, égaliser le volume et mixer plusieurs pistes.",
+    "- Platine : « Tout sauf la voix » enlève le clavier, la rue ou la musique de fond, et un bouton envoie le résultat dans Pellicule.",
+    "- Nouvelle appli, Pochoir : affiches, visuels pour les réseaux et titres animés, avec 20 modèles et 16 formats.",
+    "- Pochoir : export en PNG, JPEG, PDF pour l'imprimeur, MP4 et MOV transparent.",
+    "- Atelier : une carte pour chaque nouvelle appli."
   ],
-  "suite" : "1.4.0",
-  "taille" : 34497979
+  "suite" : "1.5.0",
+  "taille" : 41878287
 }
