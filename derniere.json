@@ -1,19 +1,23 @@
 {
-  "suite": "2.70.0",
-  "date": "2026-12-24T12:55:08.833Z",
+  "suite": "2.71.0",
+  "date": "2026-12-26T08:09:45.291Z",
   "depuis": "2.24.0",
   "notes": [
-    "Lanterne Spectacle 2.70.0 : « Réseau » dans Lanterne Launcher, pour trouver l'adresse IP de tous les appareils.",
-    "Lanterne Launcher 1.14.0 : « Réseau », dans la colonne de gauche. C'est Radar Wi-Fi, refait et intégré : tous les appareils du réseau (Wi-Fi ou câble) avec leur adresse IP, leur nom, leur type, leur marque et leur modèle, en une douzaine de secondes.",
-    "Caméras, vidéoprojecteurs, consoles, boîtiers NDI, Art-Net, imprimantes et ordinateurs de la suite sont reconnus, même quand le Mac cache l'adresse matérielle des appareils (macOS 27).",
-    "Fiche de chaque appareil : copier l'adresse, ouvrir sa page web, ping en direct, services, et un nom à toi si tu veux.",
-    "Plan des adresses : une adresse libre est proposée pour un nouvel appareil ; deux appareils sur la même adresse sont signalés.",
-    "« Surveiller » un appareil important : s'il ne répond plus, un bandeau et une notification le disent en quelques secondes, sans son.",
-    "Chaque réseau est reconnu et gardé avec les noms que tu as donnés ; l'historique de Radar Wi-Fi est repris au premier lancement.",
-    "Au premier « Analyser », le Mac demande l'accès au réseau local : accepte."
+    "Lanterne Spectacle 2.71.0 : corrections, après la relecture de toute la suite.",
+    "Un écran se débranche en plein direct : Lanterne Player, Timer, Prompteur, Questions et Mapping gardent l'écran que tu as choisi. Leur image ne part plus sur un autre écran, ne couvre plus ta régie, et se remet en place toute seule quand l'écran revient. PPT, Titrage, Infodécor et Cam retrouvent aussi leur écran quand l'ordinateur lui a donné un autre numéro.",
+    "Lanterne Rec et Stream 1.4.1 : un second clic pendant que le disque se réveille n'abîme plus l'enregistrement, le bouton affiche « Démarrage… ». Un disque débranché est signalé par son nom.",
+    "Lanterne Player 1.16.1 : un spectacle qui ne peut pas être enregistré (clé retirée, disque plein ou protégé) est signalé tout de suite, avec la raison. La croix « Vider la couche » marche en mode Spectacle.",
+    "Lanterne Questions 1.2.1 : tous les téléphones du public sont acceptés, même s'ils arrivent par la même adresse (box ou routeur). « Relié » s'affiche seulement quand Titrage ou Prompteur répond vraiment. « Rejeter » marche en mode Spectacle.",
+    "Lanterne Cam 1.20.1 : retirer une caméra ne change plus l'image à l'antenne ni l'aperçu. Celle qui est à l'antenne ne peut pas être retirée.",
+    "Code à 4 chiffres faux : il n'est plus renvoyé sans fin, et les autres logiciels du même ordinateur ne sont plus bloqués.",
+    "Lanterne Son 1.8.1 : supprimer une page vide pendant qu'un son joue ne fige plus rien, le son suit sa page.",
+    "Lanterne FDR 1.19.1 et Prompteur 1.4.1 : un export en PDF ou en texte qui échoue le dit, avec la raison.",
+    "Tous les logiciels : si leur port est encore occupé au démarrage, ils réessaient toutes les 5 secondes, FDR et le Stream Deck les retrouvent. Une commande du menu choisie pendant un rechargement n'est plus perdue. Les messages d'erreur du disque sont en français.",
+    "La charge de l'ordinateur compte aussi Lanterne Mapping et Lanterne Questions.",
+    "Module Companion 2.22.1, à importer à part : un code faux n'est plus renvoyé sans fin, et les lettres accentuées s'affichent toujours bien."
   ],
-  "maj": "Lanterne-Spectacle-Mise-a-jour-2.70.0.lanternemaj",
-  "taille": 19890385,
+  "maj": "Lanterne-Spectacle-Mise-a-jour-2.71.0.lanternemaj",
+  "taille": 19950025,
   "nouveaux": [
     "mapping",
     "questions"
