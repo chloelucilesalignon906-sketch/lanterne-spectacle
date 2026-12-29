@@ -1,13 +1,12 @@
 {
-  "version": "1.7.1",
-  "date": "2026-12-26",
+  "version": "1.8.1",
+  "date": "2026-12-28",
   "notes": [
-    "« Tout arrêter » arrête aussi Lanterne Mapping : la lecture s'arrête et ses sorties passent au noir",
-    "Les touches qui ouvrent et ferment tous les obturateurs commandent tous les projecteurs, au-delà de huit",
-    "Si le port est encore occupé au démarrage, nouvel essai toutes les 5 secondes"
+    "Regyo Tableau de bord 1.8.1 : « Lanterne Tableau de bord » change de nom, avec une nouvelle icône. Rien d'autre ne change : tes réglages, tes titres et la page du téléphone restent en place.",
+    "Il voit les ordinateurs en Regyo et ceux encore en Lanterne."
   ],
-  "maj": "Lanterne-Tableau-de-bord-1.7.1.tableaumaj",
-  "taille": 13588315,
+  "maj": "Regyo-Tableau-de-bord-1.8.1.tableaumaj",
+  "taille": 13576922,
   "moteur": "44",
   "zips": [
     "Lanterne-Tableau-de-bord-Installation-Mac-1.7.1.zip",

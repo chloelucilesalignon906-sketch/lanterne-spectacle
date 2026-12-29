@@ -1,6 +1,6 @@
-# Lanterne Tableau de bord 1.7.1
+# Regyo Tableau de bord 1.8.1
 
-Branche lue par Lanterne Tableau de bord (1.4.0 et plus) pour ses mises à jour : `derniere.json` annonce la dernière version, `Lanterne-Tableau-de-bord-1.7.1.tableaumaj` est la mise à jour signée qui s’installe depuis le Tableau de bord.
+Branche lue par Regyo Tableau de bord (1.4.0 et plus) pour ses mises à jour : `derniere.json` annonce la dernière version, `Regyo-Tableau-de-bord-1.8.1.tableaumaj` est la mise à jour signée qui s’installe depuis le Tableau de bord.
 
 Première installation, ou nouveau moteur : zips complets ci-dessous (dézipper, puis suivre le LISEZMOI).
 
@@ -10,6 +10,5 @@ Première installation, ou nouveau moteur : zips complets ci-dessous (dézipper,
 
 Nouveautés :
 
-- « Tout arrêter » arrête aussi Lanterne Mapping : la lecture s'arrête et ses sorties passent au noir
-- Les touches qui ouvrent et ferment tous les obturateurs commandent tous les projecteurs, au-delà de huit
-- Si le port est encore occupé au démarrage, nouvel essai toutes les 5 secondes
+- Regyo Tableau de bord 1.8.1 : « Lanterne Tableau de bord » change de nom, avec une nouvelle icône. Rien d'autre ne change : tes réglages, tes titres et la page du téléphone restent en place.
+- Il voit les ordinateurs en Regyo et ceux encore en Lanterne.
