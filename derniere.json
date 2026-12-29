@@ -1,21 +1,13 @@
 {
-  "suite": "2.73.0",
-  "date": "2026-12-26T10:44:13.488Z",
+  "suite": "3.0.2",
+  "date": "2026-12-28T22:08:16.723Z",
   "depuis": "2.24.0",
   "notes": [
-    "Lanterne Spectacle 2.73.0 : « Check-up » dans Lanterne Launcher, pour savoir d'un clic si tout est prêt avant le spectacle. Et Lanterne Mapping se pilote depuis FDR, Companion et le Stream Deck.",
-    "Lanterne Launcher 1.16.0 : « Check-up » est dans la colonne de gauche, sous « Réseau ». Vert, tout va bien. Orange, à vérifier. Rouge, à régler. Chaque ligne dit quoi faire et mène au bon réglage.",
-    "Le check-up regarde l'ordinateur (disques, batterie, mise en veille, charge), les écrans et le son (branchés, résolution, sorties ouvertes, sortie audio), les logiciels (version, ce que chacun signale, autorisations) et le projet en cours (médias introuvables, vidéoprojecteurs, caméras et mélangeur qui ne répondent pas).",
-    "« Retenir » garde l'installation du jour : la prochaine fois, le check-up dit ce qui a changé. « Ignorer » met une ligne de côté jusqu'au lendemain.",
-    "Le check-up ne change jamais rien tout seul. En mode Spectacle, il ne part que si tu le demandes et il reste léger.",
-    "Lanterne FDR 1.20.0 : cues Mapping (bouton « + » d'une ligne). Lancer le montage depuis le début ou à partir d'un marqueur, GO après un arrêt, se placer à un marqueur sans lancer, pause, stop, noir, ouvrir ou fermer les sorties. Un marqueur renommé ou déplacé dans Mapping reste relié à sa cue. S'il est supprimé, la cue passe en rouge et ne lance rien à sa place.",
-    "« Dans les logiciels » suit le montage : marqueur en cours, temps restant, prochain arrêt, attente d'un GO, sorties ouvertes. « Arrêter les cues » et « Remise à zéro » passent Mapping au noir, puis au début. Mapping entre dans les projets et dans le contrôle avant spectacle.",
-    "Lanterne Mapping 1.4.0 : plus d'éclair noir sur la façade quand on saute à un autre moment du montage, quand on fait glisser la tête de lecture ou quand une vidéo rattrape un retard. Le bouton Noir, lui, n'attend jamais. Un GO de trop à la fin ne relance plus le montage depuis le début. L'écran ne se met plus en veille tant qu'une sortie est ouverte.",
-    "« Nouveau projet », dans le Launcher, propose aussi Lanterne Mapping.",
-    "Module Companion 2.23.0, à importer à part : tout pour piloter Mapping. Une page « MAPPING » est prête pour le Stream Deck XL."
+    "La suite change de nom : « Lanterne Spectacle » devient « Regyo », avec un nouveau logo. Tes spectacles, tes réglages et tes médias restent en place.",
+    "Ensuite, le Launcher te propose de renommer les logiciels en un clic, hors spectacle."
   ],
-  "maj": "Lanterne-Spectacle-Mise-a-jour-2.73.0.lanternemaj",
-  "taille": 20013000,
+  "maj": "Regyo-Mise-a-jour-3.0.2.lanternemaj",
+  "taille": 19781568,
   "nouveaux": [
     "mapping",
     "questions"
