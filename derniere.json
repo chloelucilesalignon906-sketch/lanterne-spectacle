@@ -1,15 +1,13 @@
 {
-  "version": "1.6.1",
-  "date": "2026-12-26",
+  "version": "1.7.1",
+  "date": "2026-12-28",
   "notes": [
-    "Une vidéo refaite sous le même nom n'est plus jamais mélangée avec l'ancienne : si un transfert coupé reprend et que le fichier a changé, Banque recommence depuis le début",
-    "Une vidéo en cours d'export sur l'autre ordinateur est signalée au lieu d'être copiée à moitié",
-    "Le même fichier récupéré deux fois en même temps : les deux demandes aboutissent",
-    "Disque plein ou fichier illisible pendant un ajout : Banque le dit, avec le nom du fichier et la raison",
-    "Un fichier qui ne peut pas aller à la corbeille est signalé, et reste dans ta banque"
+    "La suite s'appelle maintenant Regyo : Banque garde son nom, ta banque, tes réglages et tes ordinateurs reliés. Rien d'autre ne change.",
+    "Un ordinateur avec Regyo et un autre encore avec Lanterne s'échangent leurs fichiers comme avant.",
+    "Quand le système refuse la connexion au réseau, Banque dit maintenant où l'autoriser."
   ],
-  "maj": "Banque-1.6.1.banquemaj",
-  "taille": 727711,
+  "maj": "Banque-1.7.1.banquemaj",
+  "taille": 727591,
   "moteur": "44",
   "zips": [
     "Banque-Installation-Mac-1.6.1.zip",

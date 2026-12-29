@@ -1,6 +1,6 @@
-# Banque 1.6.1
+# Banque 1.7.1
 
-Branche lue par Banque (1.3.0 et plus) pour ses mises à jour : `derniere.json` annonce la dernière version, `Banque-1.6.1.banquemaj` est la mise à jour signée qui s’installe depuis Banque.
+Branche lue par Banque (1.3.0 et plus) pour ses mises à jour : `derniere.json` annonce la dernière version, `Banque-1.7.1.banquemaj` est la mise à jour signée qui s’installe depuis Banque.
 
 Première installation, ou nouveau moteur : zips complets ci-dessous (dézipper, puis suivre le LISEZMOI).
 
@@ -10,8 +10,6 @@ Première installation, ou nouveau moteur : zips complets ci-dessous (dézipper,
 
 Nouveautés :
 
-- Une vidéo refaite sous le même nom n'est plus jamais mélangée avec l'ancienne : si un transfert coupé reprend et que le fichier a changé, Banque recommence depuis le début
-- Une vidéo en cours d'export sur l'autre ordinateur est signalée au lieu d'être copiée à moitié
-- Le même fichier récupéré deux fois en même temps : les deux demandes aboutissent
-- Disque plein ou fichier illisible pendant un ajout : Banque le dit, avec le nom du fichier et la raison
-- Un fichier qui ne peut pas aller à la corbeille est signalé, et reste dans ta banque
+- La suite s'appelle maintenant Regyo : Banque garde son nom, ta banque, tes réglages et tes ordinateurs reliés. Rien d'autre ne change.
+- Un ordinateur avec Regyo et un autre encore avec Lanterne s'échangent leurs fichiers comme avant.
+- Quand le système refuse la connexion au réseau, Banque dit maintenant où l'autoriser.
