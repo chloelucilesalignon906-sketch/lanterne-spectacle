@@ -1,13 +1,11 @@
 {
-  "version": "1.4.6",
-  "date": "2026-12-26",
+  "version": "1.5.0",
+  "date": "2026-12-28",
   "notes": [
-    "Boîtier Android : une vidéo dont l'envoi dure plus de 5 secondes n'arrive plus abîmée sur l'écran.",
-    "Boîtier Android débranché pendant un envoi : l'envoi s'arrête tout de suite avec la raison, et le bouton « Envoyer » reste utilisable. Avant, il fallait redémarrer Écran Hall.",
-    "Boîtier Android qui ne répond plus : l'envoi s'arrête au bout d'une minute, avec un message clair."
+    "Écran Hall 1.5.0 : la suite s'appelle maintenant Regyo. Écran Hall garde son nom, tes réglages, tes boîtiers et tes médias."
   ],
-  "maj": "Ecran-Hall-1.4.6.ecranhallmaj",
-  "taille": 5217306,
+  "maj": "Ecran-Hall-1.5.0.ecranhallmaj",
+  "taille": 5217069,
   "moteur": "44",
   "zips": [
     "Ecran-Hall-Installation-Mac-1.4.6.zip",
