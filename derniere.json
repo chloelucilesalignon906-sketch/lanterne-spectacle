@@ -1,13 +1,13 @@
 {
-  "suite": "3.0.3",
-  "date": "2026-12-30T07:31:03.381Z",
+  "suite": "3.1.0",
+  "date": "2026-12-30T11:29:15.355Z",
   "depuis": "2.24.0",
   "notes": [
-    "Regyo FDR 1.22.0 : en ouvrant un projet, tu choisis les logiciels à ouvrir (tous cochés par défaut).",
-    "Un logiciel décoché reste fermé cette fois, mais garde sa place et ses réglages dans le projet."
+    "Onglets : quand un logiciel est déjà ouvert, le suivant s’ouvre dans la même fenêtre ou à part, au choix.",
+    "Launcher : coche « Ouvrir directement en onglet », en bas, pour ne plus avoir la question."
   ],
-  "maj": "Regyo-Mise-a-jour-3.0.3.lanternemaj",
-  "taille": 19782526,
+  "maj": "Regyo-Mise-a-jour-3.1.0.lanternemaj",
+  "taille": 24279801,
   "nouveaux": [
     "mapping",
     "questions"
