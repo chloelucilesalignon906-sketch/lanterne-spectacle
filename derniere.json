@@ -1,13 +1,13 @@
 {
-  "suite": "3.0.2",
-  "date": "2026-12-28T22:08:16.723Z",
+  "suite": "3.0.3",
+  "date": "2026-12-30T07:31:03.381Z",
   "depuis": "2.24.0",
   "notes": [
-    "La suite change de nom : « Lanterne Spectacle » devient « Regyo », avec un nouveau logo. Tes spectacles, tes réglages et tes médias restent en place.",
-    "Ensuite, le Launcher te propose de renommer les logiciels en un clic, hors spectacle."
+    "Regyo FDR 1.22.0 : en ouvrant un projet, tu choisis les logiciels à ouvrir (tous cochés par défaut).",
+    "Un logiciel décoché reste fermé cette fois, mais garde sa place et ses réglages dans le projet."
   ],
-  "maj": "Regyo-Mise-a-jour-3.0.2.lanternemaj",
-  "taille": 19781568,
+  "maj": "Regyo-Mise-a-jour-3.0.3.lanternemaj",
+  "taille": 19782526,
   "nouveaux": [
     "mapping",
     "questions"
