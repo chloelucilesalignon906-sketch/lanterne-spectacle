@@ -1,12 +1,14 @@
 {
-  "suite": "3.1.1",
-  "date": "2026-12-30T21:09:42.530Z",
+  "suite": "3.2.0",
+  "date": "2027-01-01T20:39:17.497Z",
   "depuis": "2.24.0",
   "notes": [
-    "Mac, plein écran avec des onglets : il s’ouvre maintenant à côté du bureau, comme les autres logiciels. Glisse à trois doigts pour passer de l’un à l’autre."
+    "Dossier « Regyo Event » : le Launcher te demande où le créer. Chaque nouveau projet y va, à la date de l’événement, avec les fichiers que tu ajoutes.",
+    "Un fichier de l’ordinateur y est déplacé, jamais en double ; celui d’une clé USB ou d’un disque y est copié.",
+    "Player (Mac) : un fichier non lu (ProRes, AVI…) passe dans Pressoir et revient à sa place. « Tout convertir » met tout au même format."
   ],
-  "maj": "Regyo-Mise-a-jour-3.1.1.lanternemaj",
-  "taille": 25109364,
+  "maj": "Regyo-Mise-a-jour-3.2.0.lanternemaj",
+  "taille": 25617224,
   "nouveaux": [
     "mapping",
     "questions"
